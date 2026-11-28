@@ -5,13 +5,13 @@
 
     <page>
         <p>
-            This quiz covers course learning target #9, #10, #11, and #12.
+            This quiz covers course learning target #11, #12, #13, and #14.
             Read all <term>DIRECTIONS</term> carefully.
             Show work for full credit.
             Good luck!
         </p>
 
-        <exercise >
+        <exercise>
             <title>Learning Target 14, First Attempt</title>
 
             <introduction>
@@ -25,7 +25,7 @@
             </introduction>
 
             <task workspace="1in">
-                <statement >
+                <statement>
                     <p>
                         Find the characteristic polynomial of the matrix
                         <m>A=\begin{bmatrix}2 &amp; 3 \\ 5 &amp; 4 \\\end{bmatrix}</m>.
@@ -34,7 +34,7 @@
             </task>
 
             <task workspace="2in">
-                <statement >
+                <statement>
                     <p>
                         Identify the eigenvalues of <m>A</m> and find a basis
                         for each of the eigenspaces of <m>A</m>.
@@ -47,18 +47,18 @@
                 <statement>
                     <p>
                         Suppose for the eigenvectors <m>\vvec_{1}</m> and
-                        <m>\vvec_{2}</m> (associated with eigenvalues
-                        <m>\lambda_{1}</m> and <m>\lambda_{2}</m> respectively)
-                        found in part b, <m>\xvec=-2\vvec_{1} + 3\vvec_{2}</m>.
+                        <m>\vvec_{2}</m> found in Part (b) (associated with eigenvalues
+                        <m>\lambda_{1}</m> and <m>\lambda_{2}</m> respectively),
+                        you are given that <m>\xvec=-2\vvec_{1} + 3\vvec_{2}</m>.
                         What is <m>A\xvec</m> in terms of <m>\vvec_{1}</m> and
                         <m>\vvec_{2}</m>?
                     </p>
                 </statement>
             </task>
         </exercise>
-</page>
-<page>
+    </page>
 
+    <page>
         <exercise workspace="1in">
             <title>Learning Target 13, First Attempt</title>
 
@@ -74,8 +74,8 @@
                     <p>
                         Consider the matrix
                         <m>B = \begin{bmatrix}-1&amp;-18 \\ -3&amp;-4 \\\end{bmatrix}</m>.
-                        Verify that <m>\vvec_{1} = \twovec21</m> and
-                        <m>\vvec_{2} = \twovec{-3}1</m> are eigenvectors and
+                        Verify that <m>{\vvec_{1} = \twovec21}</m> and
+                        <m>{\vvec_{2} = \twovec{-3}1}</m> are eigenvectors and
                         find their respective eigenvalues.
                     </p>
                 </statement>
@@ -92,6 +92,7 @@
             </task>
         </exercise>
     </page>
+
     <page>
         <exercise>
             <title>Learning Target 12, Second Attempt</title>
@@ -107,17 +108,17 @@
                 <p>
                     Consider the matrix
                     <md>
-                        A = \begin{bmatrix}
+                        A = \left[\begin{array}{rrrrr}
                         1 &amp; 0 &amp; 2 &amp; -1 &amp; 0 \\ 
                         -2 &amp; 1 &amp; -7 &amp; 4 &amp; 0 \\ 
                         -1 &amp; 0 &amp; -2 &amp; 1 &amp; 1 \\ 
                         4 &amp; 2 &amp; 2 &amp; 0 &amp; -1
-                        \end{bmatrix} \sim 
-                        \begin{bmatrix}1 &amp;0 &amp;2 &amp;-1 &amp;0\\
+                        \end{array}\right] \sim 
+                        \left[\begin{array}{rrrrr} 1 &amp;0 &amp;2 &amp;-1 &amp;0\\
                          0 &amp;1 &amp;-3 &amp;2 &amp;0\\ 
                          0 &amp;0 &amp;0 &amp;0 &amp;1\\ 
                          0 &amp;0 &amp;0 &amp;0 &amp;0
-                         \end{bmatrix}
+                         \end{array}\right]
                     </md>
                 </p>
             </introduction>
@@ -182,7 +183,7 @@
                         Use a cofactor expansion to find the determinant of the
                         matrix
                         <md>
-                            A = \left[\begin{array}{rrr} 2 \amp 1 \amp 0 \\ 1 \amp 2 \amp 1 \\ -1 \amp 0 \amp k \end{array}\right]
+                            A = \left[\begin{array}{rrr} 2 \amp 1 \amp -1 \\ 1 \amp 1 \amp 0 \\ -3 \amp 2 \amp k \end{array}\right]
                         </md>
                         Your result should depend on <m>k</m>.
                     </p>
