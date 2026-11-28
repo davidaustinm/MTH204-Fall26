@@ -44,6 +44,23 @@
                     associated eigenvalue?
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    The eigenvector is <m>\vvec = \twovec{1}{1}</m> with
+                    eigenvalue of <m>\lambda = 3</m>.
+                    We know that <m>{\lambda = 3}</m> because
+                    <m>A\vvec = \twovec{3}{3},</m> which is 3 times
+                    <m>\vvec</m>.
+                    Note, it is nice to choose whole numbers as the eigenvector.
+                </p>
+
+                <p>
+                    Note that there are two eigenvectors and eigenvalues here.
+                    We will look for the second one in a few parts, so if yours
+                    is different, check there!
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -53,6 +70,20 @@
                     vector <m>\vvec</m> is an eigenvector.
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    <md>
+                        A\vvec = \left[
+    \begin{array}{cc}
+      1 \amp 2 \\
+      2 \amp 1 \\
+    \end{array}
+  \right] \twovec{1}{1} = 1\twovec{1}{2} + 1\twovec{2}{1} = \twovec{3}{3} = 3\twovec{1}{1}.
+                    </md>
+                    This confirms that <m>\lambda = 3</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -63,6 +94,26 @@
                     If so, what is the associated eigenvalue?
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    Yes!
+                    Let's call this new vector <m>\uvec</m> such that
+                    <m>\uvec = 2\vvec</m>.
+                    Then,
+                    <md>
+                        A\uvec = \left[
+    \begin{array}{cc}
+      1 \amp 2 \\
+      2 \amp 1 \\
+    \end{array}
+  \right] \twovec{2}{2} = 2\twovec{1}{2} + 2\twovec{2}{1} = \twovec{6}{6} = 3\twovec{2}{2},
+                    </md>
+                    where <m>\lambda = 3</m> still!
+                    Any scalar multiple of this <m>\vvec</m> is an eigenvector
+                    with the same eigenvalue.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -74,6 +125,19 @@
                     eigenvalue?
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    Yes!
+                    <m>\twovec{1}{-1}</m> is another eigenvector with eigenvalue
+                    <m>\lambda = -1</m>.
+                    We can see this is linearly independent with the diagram
+                    because it lies on a different line.
+                    In general, in <m>\mathbb{R}^2</m> this vector is linearly
+                    independent because it is not a scalar multiple of the
+                    previous eigenvector.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -83,6 +147,15 @@
                     relationship between <m>\vvec</m> and <m>\lambda\vvec</m>?
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    <m>\lambda</m> stretches <m>\vvec</m> to get
+                    <m>\lambda\vvec</m>.
+                    If <m>\lambda \lt 0</m>, then it flips <m>\vvec</m> over the
+                    origin.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -92,6 +165,13 @@
                     relationship between <m>\vvec</m> and <m>A\vvec</m>?
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    <m>\vvec</m> and <m>A\vvec</m> are scalar multiples or
+                    stretched versions of each other.
+                </p>
+            </solution>
         </task>
     </exercise>
 
@@ -113,6 +193,15 @@
                 How does this explain the presence of any eigenvectors?
             </p>
         </statement>
+
+        <solution component="22-solutions">
+            <p>
+                There are no (real) eigenvectors here!
+                This is a <m>90^o</m> rotation counterclockwise, so the vector
+                <m>A\xvec</m> will always form a <m>90^o</m> angle with
+                <m>\xvec</m> and never be a scalar multiple.
+            </p>
+        </solution>
     </exercise>
 
     <exercise>
@@ -138,6 +227,29 @@
                     What is the associated eigenvalue <m>\lambda</m>?
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    <md>
+                        <mrow>
+                        \left[
+    \begin{array}{rr}
+      7 \amp 6 \\
+      6 \amp -2 \\
+    \end{array}
+  \right] \twovec{2}{1} \amp =  2\twovec{7}{6} + 1\twovec{6}{-2} 
+  </mrow>
+                        <mrow>
+   \amp = \twovec{14}{12} + \twovec{6}{-2} 
+  </mrow>
+                        <mrow>
+   \amp =  \twovec{20}{10} = 10\twovec{2}{1}.
+  </mrow>
+                    </md>
+                    Therefore, <m>\vvec_1</m> is an eigenvector of <m>A</m> with
+                    the eigenvalue of <m>\lambda = 10</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1.25in">
@@ -149,12 +261,34 @@
                     What is the associated eigenvalue <m>\lambda</m>?
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    <md>
+                        <mrow>
+                        \left[
+    \begin{array}{rr}
+      7 \amp 6 \\
+      6 \amp -2 \\
+    \end{array}
+  \right] \twovec{-1}{2} \amp = -1\twovec{7}{6} + 2\twovec{6}{-2} 
+  </mrow>
+                        <mrow>
+  \amp = \twovec{-7}{-6} + \twovec{12}{-4} 
+  </mrow>
+                        <mrow>
+  \amp = \twovec{5}{-10} = -5\twovec{-1}{2}.</mrow>
+                    </md>
+                    Therefore, <m>\vvec_2</m> is an eigenvector of <m>A</m> with
+                    the eigenvalue of <m>\lambda = -5</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
             <statement>
                 <p>
-                    What is <m>A^{20} \vvec_1</m>?
+                    What is <m>A^{20}\vvec_1</m>?
                     What is <m>A^{20}\vvec_2</m>?
                     (Can do this easily by hand if you don't simplify!)
                 </p>
@@ -169,6 +303,19 @@
                     </md>
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    Using the linearity property, we have that
+                    <m>A^{20}\vvec_1 = A^{19}(A\vvec_1) = A^{19}(\lambda\vvec_1) = \lambda A^{19}\vvec_1 = \ldots = \lambda^{20}\vvec_1.</m>
+                    Therefore,
+                    <m>A^{20}\vvec_1 = \lambda^{20}\vvec_1 = (10)^{20}\vvec_1.</m>
+                </p>
+
+                <p>
+                    Similarly, <m>A^{20}\vvec_2 = (-5)^{20}\vvec_2.</m>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -178,6 +325,17 @@
                     combination of <m>\vvec_1</m> and <m>\vvec_2</m>.
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    To do this, we have that
+                    <m>{\xvec = c_1\vvec_1 + c_2\vvec_2}</m>.
+                    Putting this as an augmented matrix, we have that
+                    <m>\left[\begin{array}{rr|r} 7 \amp 6 \amp 3 \\ 6 \amp -2 \amp 0 \end{array}\right] \sim \left[\begin{array}{rr|r}1 \amp 0 \amp 3/25 \\ 0 \amp 1 \amp 9/25 \end{array}\right]</m>
+                    such that
+                    <m>{\xvec = \frac{3}{25}\vvec_1 + \frac{9}{25}\vvec_2}</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1.5in">
@@ -196,15 +354,43 @@
                     much trouble.
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    <md>
+                        <mrow>
+                        A\xvec = \amp A\left(\frac{3}{25}\vvec_1 + \frac{9}{25}\vvec_2\right) \\
+                        </mrow>
+                        <mrow>
+                        = \amp A\left(\frac{3}{25}\vvec_1\right) + A\left(\frac{9}{25}\vvec_2\right) \\
+                        </mrow>
+                        <mrow>
+                        = \amp \frac{3}{25}A\vvec_1 + \frac{9}{25}A\vvec_2 \\
+                        </mrow>
+                        <mrow>
+                        = \amp \frac{3}{25}(10)\vvec_1 + \frac{9}{25}(-5)\vvec_2 \\
+                        </mrow>
+                        <mrow>
+                        = \amp \frac{30}{25}\vvec_1 - \frac{9}{5}\vvec_2 \\
+                        </mrow>
+                    </md>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
             <statement>
                 <p>
-                    Use the strategy from part (e) to find <m>A^{20}\xvec</m>.
+                    Use the strategy from Part (e) to find <m>A^{20}\xvec</m>.
                     Don't simplify.
                 </p>
             </statement>
+
+            <solution component="22-solutions">
+                <p>
+                    <m>A^{20}\xvec = \frac{3}{25}(10)^{20}\vvec_1 + \frac{9}{25}(-5)^{20}\vvec_2</m>
+                </p>
+            </solution>
         </task>
     </exercise>
 
