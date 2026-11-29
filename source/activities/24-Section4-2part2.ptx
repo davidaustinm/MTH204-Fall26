@@ -19,7 +19,7 @@
                 <li>
                     <p>
                         The eigenvalues of <m>A</m> are the roots of the
-                        charactertic polynomial <m>{\det(A-\lambda I) = 0}</m>.
+                        characteristic polynomial/equation <m>{\det(A-\lambda I) = 0}</m>.
                     </p>
                 </li>
 
@@ -57,6 +57,22 @@
                     What is its factored characteristic polynomial?
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                        The factored characteristic polynomial is 
+                        <m>(\lambda + 2)^2</m>.
+                    </p>
+                    <sage>
+                    <input>
+A = matrix(2,2,[0, -1,
+                4, -4])
+A.fcp('x')
+                    </input>
+                    <output>
+(x + 2)^2
+                    </output>
+                    </sage>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -65,6 +81,15 @@
                     What are the eigenvalues of <m>A</m>?
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                       To find the eigenvalues, we set the
+                       characteristic polynomial equal to zero and 
+                       solve for lambda.  Here,
+                       <m>(\lambda + 2)^2 = 0</m> yields
+                       <m>\lambda = -2</m> with multiplicity 2.
+                    </p>
+                </solution>
         </task>
 
         <task workspace="2in">
@@ -74,6 +99,38 @@
                     What is the dimension of each eigenspace?
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                        We want to find the eigenvector by finding
+                        the nullspace for <m>A - (-2)I</m>.
+                        <m>A + 2I = \left[\begin{array}{rr}2 \amp -1 \\ 4 \amp -2 \end{array}\right] \sim \left[\begin{array}{rr} 1 \amp -1/2 \\ 0 \amp 0 \end{array}\right].</m>
+                        Putting the first row in parametric form we have the equation
+                        <m>x_1 - \frac{1}{2}x_2 = 0</m>.  Moving the free variable <m>x_2</m>
+                        to the right hand side, we have that <m>x_1 = \frac{1}{2}x_2.</m>
+                        Writing a general solution we have 
+                        <m>\xvec = \twovec{x_1}{x_2} = \twovec{\frac{1}{2}x_2}{x_2} = x_2\twovec{\frac{1}{2}}{1}.</m>
+                        Note, if we want to stick to whole numbers, we can take the 
+                        eigenvector and thus, the basis vector of the eigenspace 
+                        <m>E_{-2}</m> to be <m>\twovec{1}{2}</m>.
+                    </p>
+                    <p>
+                        There is only one eigenspace because there is a single
+                        eigenvalue (even though it has multiplicity 2). With one
+                        eigenvector as its basis, the dimension of the eigenspace
+                        is 1.
+                        </p>
+                    <sage>
+                    <input>
+A = matrix(2,2,[0, -1,
+                4,-4])
+(A+2*identity_matrix(2)).rref()
+                    </input>
+                    <output>
+[  1 -1/2]
+[  0    0]
+                    </output>
+                    </sage>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -84,6 +141,13 @@
                     If so, what is one such basis?
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                        No! There is only one eigenvector, so
+                        there is no basis for <m>\mathbb{R}^2</m>
+                        of the eigenvectors of <m>A</m> (we would need 2).
+                    </p>
+                </solution>
         </task>
     </exercise>
 
@@ -107,6 +171,24 @@
                     Find the factored characteristic polynomial of <m>A</m>.
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                       <m>(\lambda +1)(\lambda +2)^2</m>, which gives 
+                       eigenvalues of <m>\lambda = -1</m> and 
+                       <m>\lambda = -2</m> with multiplicity 2.
+                    </p>
+                    <sage>
+                    <input>
+A = matrix(3,3,[-1, 0, 2,
+                -2, -2, -4,
+                0, 0, -2])
+A.fcp('x')
+                    </input>
+                    <output>
+(x + 1)*(x + 2)^2
+                    </output>
+                    </sage>
+                </solution>
         </task>
 
         <task workspace="3in">
@@ -116,6 +198,35 @@
                     eigenspace and state its dimension.
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                       For <m>\lambda = -1</m> we start by considering
+                       <m>A + I = \left[\begin{array}{rrr} 0 \amp 0 \amp 2 \\
+                       -2 \amp -1 \amp -4 \\ 0 \amp 0 \amp -1 \end{array}\right]
+                       \sim  \left[\begin{array}{rrr} 1 \amp 1/2 \amp 0 \\
+                       0 \amp 0 \amp 1 \\ 0 \amp 0 \amp 0 \end{array}\right].</m>
+                       If we put the first two rows into parametric form, we
+                       have that <m>x_1 + \frac{1}{2}x_2 = 0</m> and 
+                       <m>x_3 = 0</m> with <m>x_2</m> being the free variable.
+                       Writing a general solution vector we have
+                       <m>\xvec = \threevec{x_1}{x_2}{x_3} = \threevec{-\frac{1}{2}x_2}{x_2}{0} = x_2\threevec{-\frac{1}{2}}{1}{0}.</m>
+                       Thus, the eigenvector and basis is <m>\threevec{-\frac{1}{2}}{1}{0}</m> or <m>\threevec{-1}{2}{0}</m>.
+                       This means that the dimension of the eigenspace, <m>E_{-1},</m> is 1.
+                    </p>
+                    <p>
+                        For <m>\lambda = -2</m> we start by considering
+                       <m>A + 2I = \left[\begin{array}{rrr} 1 \amp 0 \amp 2 \\
+                       -2 \amp 0 \amp -4 \\ 0 \amp 0 \amp 0 \end{array}\right]
+                       \sim  \left[\begin{array}{rrr} 1 \amp 0 \amp 2 \\
+                       0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{array}\right].</m>
+                       If we put the first row into parametric form, we
+                       have that <m>x_1 + 2x_3 = 0</m> with <m>x_2</m> and <m>x_3</m> being the free variables.
+                       Writing a general solution vector we have
+                       <m>\xvec = \threevec{x_1}{x_2}{x_3} = \threevec{-2x_3}{x_2}{x_3} = x_2\threevec{0}{1}{0} + x_3\threevec{-2}{0}{1}.</m>
+                       Thus, the eigenvectors are/basis is <m>\left\{\threevec{0}{1}{0},\threevec{-2}{0}{1}\right\}</m>.
+                       This means that the dimension of the eigenspace, <m>E_{-2},</m> is 2.
+                        </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -125,6 +236,15 @@
                     eigenvectors of <m>A</m>?
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                       Yes! There are three linearly
+                       independent eigenvectors from <m>A</m> that 
+                       span <m>\mathbb{R}^3</m>. So,
+                       <m>\left\{\threevec{1}{-2}{0},\threevec{0}{1}{0},\threevec{-2}{0}{1}\right\}</m>
+                       is a basis.
+                    </p>
+                </solution>
         </task>
     </exercise>
 
@@ -148,6 +268,13 @@
                     Find the factored characteristic polynomial of <m>B</m>.
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                        <m>(\lambda + 1)(\lambda + 2)^2</m> such that the
+                        eigenvalues are <m>\lambda = -1</m> and 
+                        <m>\lambda = -2</m> with multiplicity 2.
+                    </p>
+                </solution>
         </task>
 
         <task workspace="3in">
@@ -157,6 +284,35 @@
                     eigenspace and the dimension of that eigenspace.
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                       For <m>\lambda = -1</m> we start by considering
+                       <m>B + I = \left[\begin{array}{rrr} -4 \amp -2 \amp -6 \\
+                       -2 \amp -1 \amp -4 \\ 2 \amp 1 \amp 3 \end{array}\right]
+                       \sim  \left[\begin{array}{rrr} 1 \amp 1/2 \amp 0 \\
+                       0 \amp 0 \amp 1 \\ 0 \amp 0 \amp 0 \end{array}\right].</m>
+                       If we put the first two rows into parametric form, we
+                       have that <m>x_1 + \frac{1}{2}x_2 = 0</m> and 
+                       <m>x_3 = 0</m> with <m>x_2</m> being the free variable.
+                       Writing a general solution vector we have
+                       <m>\xvec = \threevec{x_1}{x_2}{x_3} = \threevec{-\frac{1}{2}x_2}{x_2}{0} = x_2\threevec{-\frac{1}{2}}{1}{0}.</m>
+                       Thus, the eigenvector and basis is <m>\threevec{-\frac{1}{2}}{1}{0}</m> or <m>\threevec{-1}{2}{0}</m>.
+                       This means that the dimension of the eigenspace, <m>E_{-1},</m> is 1.
+                    </p>
+                    <p>
+                        For <m>\lambda = -2</m> we start by considering
+                       <m>B + 2I = \left[\begin{array}{rrr} -3 \amp -2 \amp -6 \\
+                       -2 \amp 0 \amp -4 \\ 2 \amp 1 \amp 4 \end{array}\right]
+                       \sim  \left[\begin{array}{rrr} 1 \amp 0 \amp 2 \\
+                       0 \amp 1 \amp 0 \\ 0 \amp 0 \amp 0 \end{array}\right].</m>
+                       If we put the first row into parametric form, we
+                       have that <m>x_1 + 2x_3 = 0</m> and <m>x_2 = 0</m> with <m>x_3</m> being the free variable.
+                       Writing a general solution vector we have
+                       <m>\xvec = \threevec{x_1}{x_2}{x_3} = \threevec{-2x_3}{0}{x_3} = x_3\threevec{-2}{0}{1}.</m>
+                       Thus, the eigenvector and basis is <m>\threevec{-2}{0}{1}</m>.
+                       This means that the dimension of the eigenspace, <m>E_{-2},</m> is 1.
+                        </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -167,6 +323,14 @@
                     If so, what is one such basis?
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                        No, there are only two linearly independent
+                        eigenvectors, so we can't form a basis
+                        for <m>\mathbb{R}^3</m> using the eigenvectors 
+                        of <m>B</m>.
+                    </p>
+                </solution>
         </task>
     </exercise>
 
@@ -193,6 +357,11 @@
                     matrix?
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                        The eigenvalues are the diagonal elements!
+                    </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -201,6 +370,11 @@
                     What are the eigenvalues of this matrix <m>A</m>?
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                       The eigenvalues here are <m>2, 4,</m> and <m>-3</m>. 
+                    </p>
+                </solution>
         </task>
 
         <task workspace="3in">
@@ -210,6 +384,68 @@
                     dimensions.
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                       For <m>\lambda = 2</m> we start by considering
+                       <m>A - 2I =
+  \left[\begin{array}{rrr}
+    0 \amp -4 \amp -19 \\
+    0 \amp 2 \amp 7 \\
+    0 \amp 0 \amp -5
+  \end{array}\right] \sim \left[\begin{array}{rrr}
+    0 \amp 1 \amp 0 \\
+    0 \amp 0 \amp 1 \\
+    0 \amp 0 \amp 0
+  \end{array}\right].</m>
+                       If we put the first two rows into parametric form, we
+                       have that <m>x_2 = 0</m> and 
+                       <m>x_3 = 0</m> with <m>x_1</m> being the free variable.
+                       Writing a general solution vector we have
+                       <m>\xvec = \threevec{x_1}{x_2}{x_3} = \threevec{x_1}{0}{0} = x_1\threevec{1}{0}{0}.</m>
+                       Thus, the eigenvector and basis is <m>\threevec{1}{0}{0}</m>.
+                       This means that the dimension of the eigenspace, <m>E_{2},</m> is 1.
+                    </p>
+                    <p>
+                        For <m>\lambda = 4</m> we start by considering
+                       <m>A - 4I =
+  \left[\begin{array}{rrr}
+    -2 \amp -4 \amp -19 \\
+    0 \amp 0 \amp 7 \\
+    0 \amp 0 \amp -7
+  \end{array}\right] \sim \left[\begin{array}{rrr}
+    1 \amp 2 \amp 0 \\
+    0 \amp 0 \amp 1 \\
+    0 \amp 0 \amp 0
+  \end{array}\right].</m>
+                       If we put the first two rows into parametric form, we
+                       have that <m>x_1 + 2x_2 = 0</m> and 
+                       <m>x_3 = 0</m> with <m>x_2</m> being the free variable.
+                       Writing a general solution vector we have
+                       <m>\xvec = \threevec{x_1}{x_2}{x_3} = \threevec{-2x_2}{x_2}{0} = x_2\threevec{-2}{1}{0}.</m>
+                       Thus, the eigenvector and basis is <m>\threevec{-2}{1}{0}</m>.
+                       This means that the dimension of the eigenspace, <m>E_{3},</m> is 1.
+                        </p>
+<p>
+                        For <m>\lambda = -3</m> we start by considering
+                       <m>A + 3I =
+  \left[\begin{array}{rrr}
+    5 \amp -4 \amp -19 \\
+    0 \amp 7 \amp 7 \\
+    0 \amp 0 \amp 0
+  \end{array}\right] \sim \left[\begin{array}{rrr}
+    1 \amp 0 \amp -3 \\
+    0 \amp 1 \amp 1 \\
+    0 \amp 0 \amp 0
+  \end{array}\right].</m>
+                       If we put the first two rows into parametric form, we
+                       have that <m>x_1 - 3x_3 = 0</m> and 
+                       <m>x_2 + x_3 = 0</m> with <m>x_3</m> being the free variable.
+                       Writing a general solution vector we have
+                       <m>\xvec = \threevec{x_1}{x_2}{x_3} = \threevec{3x_3}{-x_3}{x_3} = x_3\threevec{3}{-1}{1}.</m>
+                       Thus, the eigenvector and basis is <m>\threevec{3}{-1}{1}</m>.
+                       This means that the dimension of the eigenspace, <m>E_{-3},</m> is 1.
+                        </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -219,6 +455,12 @@
                     eigenvectors of <m>A</m>?
                 </p>
             </statement>
+            <solution component="24-solutions">
+                    <p>
+                        Yes! There are 3 distinct eigenvectors, so these
+                        can be used as a basis of <m>\real^3</m>.
+                    </p>
+                </solution>
         </task>
     </exercise>
 
@@ -238,8 +480,42 @@
                 basis of <m>\real^m</m> consisting of eigenvectors of <m>C</m>?
             </p>
         </statement>
+        <solution component="24-solutions">
+                    <p>
+                        If <m>C</m> is an <m>m\times m</m> matrix, then <m>m</m>
+                        is 4 because there are 4 eigenvalues/instances of 
+                        <m>\lambda</m>.  These eigenvalues are 
+                        <m>2, 4, 6,</m> and <m>13</m>.
+                    </p>
+                    <p>
+                        Yes! There will be a basis consisting of eigenvectors of <m>C</m>.
+                        This is because there are 4 distinct eigenvalues, each of 
+                        which will yield one linearly independent eigenvector.
+                        </p>
+                </solution>
     </exercise>
-
+    
+    <p> There are some useful Sage commands, which you can use
+    after you've entered a square matrix <m>A</m>.
+    <ul>
+        <li>As mentioned, <c>A.fcp('x')</c> gives you
+        the factored characteristic polynomial with variable <m>x</m>.</li>
+             <li>The command <c>A.charpoly('x')</c> gives you the 
+             characteristic polynomial (not factored). </li>
+                 <li>The command <c>A.eigenvalues()</c> gives
+                 you the eigenvalues of <m>A</m>. </li>
+                     <li>The command <c>A.eigenvectors_right()</c> gives
+                     you the eigenvectors. Note, it's right because in 
+                     <m>A\vvec = \lambda\vvec</m> the vector
+                     <m>\vvec</m> appears
+                     to the right of <m>A</m>. </li>
+                         <li> Be careful in Sage in general. For example, 
+                         it is possible that Sage can give you the wrong
+                         answer in some situations with decimals. See Part (d)
+                         in Activity 4.2.5 in your textbook for an example of this.</li>
+        </ul>
+    </p>
+    
     <outcomes>
         <introduction>
             <p>
