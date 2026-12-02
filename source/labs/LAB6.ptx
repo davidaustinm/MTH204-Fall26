@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <worksheet>
-    <title>Lab 6, Due: December ??, 2026</title>
+    <title>Lab 6, Due: December 11, 2026</title>
 
     <introduction>
         <p>
@@ -27,7 +27,7 @@
 
                 <li>
                     <p>
-                        This lab is graded out of 30 points.
+                        This lab is graded out of 34 points.
                         The number of points for each part are indicated next to
                         the problem.
                         You earn full credit by including your reasoning,
@@ -40,8 +40,8 @@
         <p>
             Today we'll look at the linear algebra behind Google's wildly
             successful search engine.
-            Back when Google used to tell you the number of search results,
-            I googled the phrase <q>linear algebra.</q> Google tells me that it
+            Back when Google used to tell you the number of search results, I
+            googled the phrase <q>linear algebra.</q> Google tells me that it
             knows of about 170 <em>million</em> (!) pages that contain those two
             words, and that the Wikipedia page is likely to be useful to me.
             So how does it determine which ones to list first?
@@ -52,8 +52,9 @@
             an algorithm at Stanford University as part of a research project
             about a new kind of search engine.
             As computer science PhD students they had the idea that information
-            on the web could be ordered in a hierarchy by <q>link popularity</q>: a
-            page ranks higher if there are more links to it.
+            on the web could be ordered in a hierarchy by
+            <q>link popularity</q>: a page ranks higher if there are more links
+            to it.
             So basically Google's first algorithm computes a quantity called
             <em>PageRank</em> <trademark/> for each page on the Internet.
             Pages with a higher PageRank are deemed to be more valuable.
@@ -177,9 +178,6 @@
             pages and the web pages contain links to one another as shown below.
         </p>
 
-        <image source="images/lab6-cyclicweb.png" width="50%"/>
-
-
         <p>
             The PageRank of page <m>i</m> will be denoted by <m>x_{i}</m>.
             PageRank is both <q>given away</q> and <q>earned</q> by linking to
@@ -214,24 +212,24 @@
         </p>
     </introduction>
 
-    <exercise>
+    <exercise workspace="2in">
         <statement>
             <p>
-                (2) Write the individual equations for <m>x_{2}</m> and
-                <m>x_{3}</m> for the web on the previous page, and then write
-                the three equations involving <m>x_{1}</m>, <m>x_{2}</m>, and
-                <m>x_{3}</m> in matrix-vector form <m>\vec{x} = G\vec{x}</m> (clearly
-                identifying <m>G</m>), where
-                <m>\vec{x}=\left[\begin{array}{c}x_1\\x_2\\x_3\end{array}\right]</m>.
+                <em>(2 points)</em> Write the individual equations for
+                <m>x_{2}</m> and <m>x_{3}</m> for the web on the previous page,
+                and then write the three equations involving <m>x_{1}</m>,
+                <m>x_{2}</m>, and <m>x_{3}</m> in matrix-vector form
+                <m>\xvec = G\xvec</m> (clearly identifying <m>G</m>), where
+                <m>\xvec=\left[\begin{array}{c}x_1\\x_2\\x_3\end{array}\right]</m>.
             </p>
         </statement>
     </exercise>
 
-    <exercise>
+    <exercise workspace="3in">
         <statement>
             <p>
-                (2) You should notice that <m>G</m>, the <q>Google</q> matrix
-                in #1, is a stochastic matrix.
+                <em>(2 points)</em> You should notice that <m>G</m>, the
+                <q>Google</q> matrix in #1, is a stochastic matrix.
                 Explain why this will always be the case (regardless of whether
                 there are 3 or 3,000,000,000 web pages considered), referring
                 explicitly to how PageRanks are assigned and what it means for a
@@ -240,19 +238,23 @@
         </statement>
     </exercise>
 
-    <exercise>
+    <exercise workspace="3in">
         <statement>
             <p>
-                (3) The PageRank vector <m>\vec{x}</m> satisfies the equation
-                <m>\vec{x} = G\vec{x}</m>, so <m>\xvec</m> is the steady-state vector of
-                this stochastic matrix.
+                <em>(3 points)</em> The PageRank vector <m>\xvec</m> satisfies
+                the equation <m>\xvec = G\xvec</m>, so <m>\xvec</m> is the
+                steady-state vector of this stochastic matrix.
                 For the Google matrix, <m>G</m>, for the 3-page example of the
                 Internet you considered in #1 and #2, find the steady-state
-                vector by solving the equation <m>\vec{x} = G\vec{x}</m> (only using
-                Sage to row reduce a matrix).
+                vector by solving the equation <m>\xvec = G\xvec</m>.
                 Show your work in the space below.
+                Notice that the solutions form a 1-dimensional subspace.
+                Since we’re just interested in the relative size of the entries,
+                we can choose any vector in that subspace to be the PageRank
+                vector.
+                Looking at the vector we choose, which of the three web pages
+                has the highest PageRank and which has the smallest?
                 What is the page with the highest PageRank?
-                How does your result compare to your prediction in #2?
             </p>
         </statement>
     </exercise>
@@ -267,10 +269,10 @@
     </p>
 
     <p>
-        Any scalar multiple of <m>\vec{x}</m> is also a stationary vector (because
+        Any scalar multiple of <m>\xvec</m> is also a stationary vector (because
         if <m>A\vvec=\vvec</m> then <m>A(k\vvec) = k(A\vvec)=k\vvec</m>).
         When dealing with stochastic matrices, we usually require that the
-        entries in <m>\vec{x}</m> add up to 1 since we think of them as
+        entries in <m>\xvec</m> add up to 1 since we think of them as
         probabilities.
         In this case, there is really no need to impose that restriction.
         What's important is the relative size of the numbers.
@@ -281,35 +283,35 @@
         world-wide web which contains over a one billion websites and over 130
         trillion individual web pages.
         This means it is not feasible to compute the stationary vector by
-        finding all of the solutions to <m>(G-I)\vec{x} = \vec{0}</m>.
+        finding all of the solutions to <m>(G-I)\xvec = \zerovec</m>.
         Instead, the Google PageRank algorithm creates a Markov chain and
         iterates.
         For instance, the algorithm begins with any initial guess for the
         PageRank, say,
         <md>
-            \vec{x}_{0}=\left[\begin{array}{c}1 \\ 0 \\ \vdots \\ 0\end{array}\right]
+            \xvec_{0}=\left[\begin{array}{c}1 \\ 0 \\ \vdots \\ 0\end{array}\right]
         </md>
-        and creates <m>\vec{x}_{1}=G\vec{x}_{0}</m>, <m>\vec{x}_{2}=G\vec{x}_{1}</m>,
-        <m>\ldots</m>, and in general, <m>\vec{x}_{k+1}=G\vec{x}_{k}</m>.
+        and creates <m>\xvec_{1}=G\xvec_{0}</m>, <m>\xvec_{2}=G\xvec_{1}</m>,
+        <m>\ldots</m>, and in general, <m>\xvec_{k+1}=G\xvec_{k}</m>.
         These vectors will typically
         <fn>Note that technically we need every entry in some power of the matrix <m>G</m> 
                     to be positive in order to guarantee convergence.</fn>
         converge to the PageRank vector.
-        That is, as <m>k</m> gets large, <m>\vec{x}_{k} \to \vec{x}</m> due to the
+        That is, as <m>k</m> gets large, <m>\xvec_{k} \to \xvec</m> due to the
         important theorem from more advanced linear algebra, the
-        Perron-Frobenius Theorem, mentioned at the top of page 2 of this lab.
+        Perron-Frobenius Theorem.
     </p>
 
-    <exercise>
+    <exercise workspace="5in">
         <statement>
             <p>
-                (2) If you visit the page
-                <url href="https://gvsu.edu/s/2GC">https://gvsu.edu/s/3dL</url>
+                <em>(2 points)</em> If you visit the page
+                <url href="https://gvsu.edu/s/3dL">https://gvsu.edu/s/3dL</url>
                 (scroll down to part (g)), you will find some Sage code that
                 will be helpful for this lab.
-                The command <em>markov<em/>chain(A, x0, N)</em> defines the
-                function that prints <m>N</m> vectors in the Markov chain
-                defined by a stochastic matrix <m>A</m> and initial state vector
+                The command <em>markov_chain(A, x0, N)</em> defines the function
+                that prints <m>N</m> vectors in the Markov chain defined by a
+                stochastic matrix <m>A</m> and initial state vector
                 <m>\xvec_{0}</m>.
             </p>
 
@@ -322,13 +324,22 @@
 
             <p>
                 To do this, you will need to enter your google matrix <m>G</m>
-                and a vector <m>x_{0}</m>.
+                and a vector <m>\xvec_{0}</m>.
+                When you enter <m>G</m> in Sage, do so exactly (with fractional
+                entries - that is, enter <em>1/3</em> instead of <em>0.33</em>).
+                It is a good idea to print the matrix to check you entered it
+                correctly.
                 You can use <em>x0 = vector([1, 0, 0])</em>.
                 What do you find after 20 terms?
                 Report the first, second, and last two vectors in the Markov
                 chain (labeling them <m>\xvec_{1}</m>, <m>\xvec_{2}</m>, and
                 <m>\xvec_{20}</m>), and interpret the meaning of the final
                 vector by writing a sentence about it.
+                Make sure to comment on what you notice about the vectors
+                <m>\xvec_k</m>.
+                Why do these results demonstrate the Perron-Frobenius theorem?
+                Explain and connect to the matrix <m>G</m> and why we might
+                expect this behavior.
             </p>
         </statement>
     </exercise>
@@ -336,16 +347,15 @@
     <exercise>
         <introduction>
             <p>
-                (5) Now consider the 8-page Internet given by the image below.
+                <em>(5 points)</em> Now consider the 8-page Internet given by
+                the image below.
             </p>
 
             <image source="images/lab6-goodweb.png" width="50%"/>
-
-
             <p>
                 Determine the PageRank for each of the 8 pages in the Internet
                 in #8 by finding the Google matrix <m>G</m> for this web and
-                creating a Markov chain <m>\vec{x}_{k+1}=G\vec{x}_{k}</m> that uses
+                creating a Markov chain <m>\xvec_{k+1}=G\xvec_{k}</m> that uses
                 <em>x0 = vector([1, 0, 0, 0, 0, 0, 0, 0])</em>.
                 Summarize your work and explain your findings below: you must
             </p>
@@ -354,10 +364,21 @@
         <task>
             <statement>
                 <p>
-                    report the <m>8 \times 8</m> matrix <m>G</m>, (I've
-                    provided a grid below to keep you organized, you can enter
-                    just the nonzero numbers)
+                    report the <m>8 \times 8</m> matrix <m>G</m>, (I've provided
+                    a grid below to keep you organized, you can enter just the
+                    nonzero numbers)
                 </p>
+
+                <figure xml:id="fig-grid-8x8">
+                    <caption>An 8 x 8 grid</caption>
+                    <image width="50%">
+                        <latex-image>
+      \begin{tikzpicture}
+        \draw[step=1cm] (0,0) grid (8,8);
+      \end{tikzpicture}
+                        </latex-image>
+                    </image>
+                </figure>
             </statement>
         </task>
 
@@ -371,7 +392,7 @@
             </statement>
         </task>
 
-        <task>
+        <task workspace="8in">
             <statement>
                 <p>
                     write at least one sentence of discussion that clearly
@@ -381,28 +402,10 @@
         </task>
     </exercise>
 
-    <p>
-        When you enter <m>G</m> in Sage, do so exactly (with fractional entries
-        - that is, enter <em>1/3</em> instead of <em>0.33</em>).
-        It is a good idea to print the matrix to check you entered it correctly.
-    </p>
-
-    <figure xml:id="fig-grid-8x8">
-  <caption>An 8 x 8 grid</caption>
-  <image width="50%">
-    <latex-image>
-      \begin{tikzpicture}
-        \draw[step=1cm] (0,0) grid (8,8);
-      \end{tikzpicture}
-    </latex-image>
-  </image>
-</figure>
-
-
-    <exercise>
+    <exercise workspace="5in">
         <statement>
             <p>
-                (4) This question is about when things go wrong.
+                <em>(4 points)</em> This question is about when things go wrong.
                 What happens when you consider the following web and construct
                 the Google matrix and a Markov chain to try to find the PageRank
                 vector?
@@ -413,25 +416,24 @@
             </p>
 
             <image source="images/lab6-cyclic.png" width="50%"/>
-
-        </statement>
-    </exercise>
-
-        <figure xml:id="fig-grid-5x5">
-  <caption>A 5 × 5 grid</caption>
-  <image width="50%">
-    <latex-image>
+            <figure xml:id="fig-grid-5x5">
+        <caption>A 5 × 5 grid</caption>
+        <image width="50%">
+            <latex-image>
       \begin{tikzpicture}
         \draw[step=1cm] (0,0) grid (5,5);
       \end{tikzpicture}
-    </latex-image>
-  </image>
-</figure>
+            </latex-image>
+        </image>
+    </figure>
+        </statement>
+    </exercise>
 
-    <exercise>
+    <exercise workspace="2in">
         <statement>
             <p>
-                (2) What do you think the actual PageRank vector should be?
+                <em>(2 points)</em> What do you think the actual PageRank vector
+                should be for #6?
                 Why?
                 Verify using appropriate linear algebra that your conclusion is
                 correct.
@@ -446,14 +448,14 @@
         make a small modification of that Google matrix to obtain the one for
         this web.
     </p>
-    <image source="images/lab6-reducible.png" width="50%"/>
 
-    <exercise>
+    <image source="images/lab6-reducible.png" width="50%"/>
+    <exercise workspace="2in">
         <statement>
             <p>
-                (4) Show the Google matrix and the results of your attempts to
-                find the PageRank vector through the standard Markov chain, and
-                include discussion of what happens.
+                <em>(4 points)</em> Show the Google matrix and the results of
+                your attempts to find the PageRank vector through the standard
+                Markov chain, and include discussion of what happens.
             </p>
         </statement>
     </exercise>
@@ -465,31 +467,28 @@
         box are found to be zero.
         As in the previous problem, the Google matrix is not a positive matrix.
     </p>
+
     <image source="images/lab6-reduciblewithbox.png" width="50%"/>
-
-
     <exercise>
-        <task>
-            <statement>
-                <p>
-                    (3) Google fixes the problems shown in #'s 6 and 7 by
-                    turning the matrix into a positive stochastic matrix.
-                    If there are <m>n</m> pages on the internet, they construct
-                    the matrix <m>H_{n}</m> which is <m>n\times n</m> and all of
-                    the entries are <m>\frac{1}{n}</m>.
-                    Then they create <m>G'</m> a positive stochastic matrix that
-                    mixes the Google matrix and <m>H_{n}</m> together.
-                    That is, <m>G' = \alpha G + (1-\alpha)H_{n}</m> for some
-                    <m>\alpha</m>.
-                    The weight <m>\alpha</m> they use is a trade secret, but
-                    it's thought to be about 0.15.
-                    For this problem, use the code at
-                    <url href="https://gvsu.edu/s/3dM"/>.
-                </p>
-            </statement>
-        </task>
+        <introduction>
+            <p>
+                <em>(3 points)</em> Google fixes the problems shown in #'s 6, 7, and
+                8 by turning the matrix into a positive stochastic matrix.
+                If there are <m>n</m> pages on the internet, they construct the
+                matrix <m>H_{n}</m> which is <m>n\times n</m> and all of the
+                entries are <m>\frac{1}{n}</m>.
+                Then they create <m>G'</m> a positive stochastic matrix that
+                mixes the Google matrix and <m>H_{n}</m> together.
+                That is, <m>G' = \alpha G + (1-\alpha)H_{n}</m> for some
+                <m>\alpha</m>.
+                The weight <m>\alpha</m> they use is a trade secret, but it's
+                thought to be about 0.15.
+                For this problem, use the code at
+                <url href="https://gvsu.edu/s/3dM"/>.
+            </p>
+        </introduction>
 
-        <task>
+        <task workspace="2in">
             <statement>
                 <p>
                     Consider the original Internet with three pages used in #'s
@@ -501,7 +500,7 @@
             </statement>
         </task>
 
-        <task>
+        <task workspace="2in">
             <statement>
                 <p>
                     Find the modified PageRank vector for the Internet shown in
@@ -512,7 +511,7 @@
             </statement>
         </task>
 
-        <task>
+        <task workspace="2in">
             <statement>
                 <p>
                     Find the modified PageRank vector for the Internet shown in
@@ -524,10 +523,11 @@
         </task>
     </exercise>
 
-    <exercise>
+    <exercise workspace="5in">
         <statement>
             <p>
-                (7) An Internet with 10 pages is described in the table below.
+                <em>(7 points)</em> An Internet with 10 pages is described in
+                the table below.
                 Construct a graph of the web (like those given in preceding
                 problems), find and state the Google matrix <m>G</m>, and
                 compute the relevant Markov chain (report the first two and the
@@ -545,10 +545,7 @@
                 Make sure to print it in Sage to make sure it's entered
                 correctly before you execute the Markov chain command.
             </p>
-        </statement>
-    </exercise>
-
-    <tabular top="minor" left="minor">
+             <tabular top="minor" left="minor">
         <col right="minor"/>
         <col right="minor"/>
         <row bottom="minor">
@@ -607,16 +604,19 @@
         </row>
     </tabular>
 
-        <figure xml:id="fig-grid-10x10">
-  <caption>A 10 x 10 grid</caption>
-  <image width="50%">
-    <latex-image>
+    <figure xml:id="fig-grid-10x10">
+        <caption>A 10 x 10 grid</caption>
+        <image width="50%">
+            <latex-image>
       \begin{tikzpicture}
         \draw[step=1cm] (0,0) grid (10,10);
       \end{tikzpicture}
-    </latex-image>
-  </image>
-</figure>
+            </latex-image>
+        </image>
+    </figure>
+        </statement>
+    </exercise>
+
     <p>
         Would you like to know the PageRank of a given web page?
         Go here <url href="http://www.checkpagerank.biz/"/> and type in the URL
