@@ -222,6 +222,7 @@
                 <m>\xvec = G\xvec</m> (clearly identifying <m>G</m>), where
                 <m>\xvec=\left[\begin{array}{c}x_1\\x_2\\x_3\end{array}\right]</m>.
             </p>
+            <image source="images/lab6-cyclicweb.png" width="50%"/>
         </statement>
     </exercise>
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <worksheet>
-    <title>Lab 6, Due: December 11, 2026</title>
+    <title>Lab 5, Due: December 11, 2026</title>
 
     <introduction>
         <p>
@@ -222,6 +222,7 @@
                 <m>\xvec = G\xvec</m> (clearly identifying <m>G</m>), where
                 <m>\xvec=\left[\begin{array}{c}x_1\\x_2\\x_3\end{array}\right]</m>.
             </p>
+            <image source="images/lab6-cyclicweb.png" width="50%"/>
         </statement>
     </exercise>
 
@@ -369,7 +370,7 @@
                     nonzero numbers)
                 </p>
 
-                <figure xml:id="fig-grid-8x8">
+                <figure xml:id="fig-grid-8x8_MHR">
                     <caption>An 8 x 8 grid</caption>
                     <image width="50%">
                         <latex-image>
@@ -416,7 +417,7 @@
             </p>
 
             <image source="images/lab6-cyclic.png" width="50%"/>
-            <figure xml:id="fig-grid-5x5">
+            <figure xml:id="fig-grid-5x5_MHR">
         <caption>A 5 × 5 grid</caption>
         <image width="50%">
             <latex-image>
@@ -604,7 +605,7 @@
         </row>
     </tabular>
 
-    <figure xml:id="fig-grid-10x10">
+    <figure xml:id="fig-grid-10x10_MHR">
         <caption>A 10 x 10 grid</caption>
         <image width="50%">
             <latex-image>
