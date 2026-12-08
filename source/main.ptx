@@ -163,7 +163,7 @@
         </chapter>
 
     <chapter xml:id="final" component="final1">
-            <title>Learning Target Quizzes</title>
+            <title>Final Exam</title>
 
             <!-- Include handouts -->
             <xi:include href="./final/finalF26.ptx"/>
