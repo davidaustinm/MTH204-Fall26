@@ -19,6 +19,11 @@
                     terms of <m>\vvec_1</m> and <m>\vvec_2</m>?
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -40,6 +45,11 @@
                     <m>{AP = A\begin{bmatrix}\vvec_1 \amp \vvec_2 \end{bmatrix}}</m>?
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -53,6 +63,11 @@
       \end{array}\right]</m>.
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <task workspace=".9in">
@@ -62,6 +77,11 @@
                     <m>A = PDP^{-1}</m>.
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <conclusion>
@@ -105,6 +125,11 @@
                     <m>A=PDP^{-1}</m>.
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -121,6 +146,11 @@
                     <m>A^2</m>?
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -129,6 +159,11 @@
                     What about <m>A^k</m> for some power <m>k</m>?
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -143,6 +178,11 @@
                     <m>A^{-1}</m>?
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
     </exercise>
 
@@ -170,6 +210,11 @@
                     <m>A = PDP^{-1}</m>.
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -182,6 +227,11 @@
                     In calculus speak, what is <m>\lim_\limits{k\to\infty} D^k</m>?
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -190,6 +240,11 @@
                     What does this say about <m>\lim_\limits{k\to\infty} A^k</m>?
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
 
         <task workspace="1in">
@@ -203,6 +258,11 @@
                     <m>{\lim_\limits{k\to\infty} A^k \xvec_0 = \lim_\limits{k\to\infty} A^k\twovec PQ}</m>?
                 </p>
             </statement>
+            <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
         </task>
     </exercise>
 
@@ -221,6 +281,11 @@
                 or not!
             </p>
         </statement>
+        <solution component="26-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <outcomes>

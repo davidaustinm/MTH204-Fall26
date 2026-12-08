@@ -49,6 +49,11 @@
                 eigenvalues.
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -60,6 +65,11 @@
                 <m>{\bf v}_1</m> and <m>{\bf v}_2</m>.
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -75,6 +85,11 @@
                 answers.)
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -86,6 +101,11 @@
                 Hint: there might be powers of <m>k</m> in your answer
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -96,6 +116,11 @@
                 <m>\xvec_k</m> goes to 0?
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -107,6 +132,11 @@
                 (Recall <m>\xvec_k = \twovec{R_k}{S_k}</m>.)
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -118,6 +148,11 @@
                 becomes very large?
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -127,6 +162,11 @@
                 becomes very large no matter what the initial populations are.
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -152,6 +192,11 @@
                 how much the population grows each year.
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -168,6 +213,11 @@
                 case?)
             </p>
         </statement>
+        <solution component="25-solutions">
+                    <p>
+                        
+                    </p>
+                </solution>
     </exercise>
 
     <outcomes>
