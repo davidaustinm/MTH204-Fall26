@@ -162,5 +162,12 @@
             <xi:include href="./LTs/12-LT11121314.ptx"/>
         </chapter>
 
+    <chapter xml:id="final" component="final1">
+            <title>Learning Target Quizzes</title>
+
+            <!-- Include handouts -->
+            <xi:include href="./final/finalF26.ptx"/>
+        </chapter>
+
     </book>
 </pretext>
