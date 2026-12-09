@@ -162,6 +162,7 @@
             <xi:include href="./LTs/10-LT891011.ptx"/>  
             <xi:include href="./LTs/11-LT9101112.ptx"/>   
             <xi:include href="./LTs/12-LT11121314.ptx"/>
+            <xi:include href="./LTs/13-LT121314.ptx"/>
         </chapter>
 
     <chapter xml:id="final" component="final1">
