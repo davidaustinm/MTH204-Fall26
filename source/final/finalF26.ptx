@@ -3,12 +3,13 @@
 <worksheet component="final1">
     <title>Fall 26 - Final Exam - MTH 204</title>
 
+    <page>
     <p>
        <term> Instructions</term>
        </p>
        <p>
 Please explain all of your work thoroughly. That means, as best as you can, show your work and explain
-your reasoning. Write your answers in the spaces provided. 
+your reasoning. Use correct notation. Write your answers in the spaces provided. 
 </p>
 <p>
     You may use the page of Sage cells at gvsu.edu/s/0Ng.
@@ -18,6 +19,60 @@ out of space ask for blank paper.
 <p>
 Take a deep breath and do your best. You all are amazing!
     </p>
+
+    <table xml:id="table-exam-grades">
+  <title>Final Exam Grading</title>
+  <tabular halign="center" top="major" bottom="minor" left="minor" right="minor">
+    <row header="yes" bottom="major">
+      <cell>Question</cell>
+      <cell>Possible Points</cell>
+      <cell>Points Earned</cell>
+    </row>
+    <row>
+      <cell>1</cell>
+      <cell>10</cell>
+      <cell><nbsp/></cell>
+    </row>
+    <row>
+      <cell>2</cell>
+      <cell>10</cell>
+      <cell><nbsp/></cell>
+    </row>
+    <row>
+      <cell>3</cell>
+      <cell>10</cell>
+      <cell><nbsp/></cell>
+    </row>
+    <row>
+      <cell>4</cell>
+      <cell>10</cell>
+      <cell><nbsp/></cell>
+    </row>
+    <row>
+      <cell>5</cell>
+      <cell>12</cell>
+      <cell><nbsp/></cell>
+    </row>
+    <row>
+      <cell>6</cell>
+      <cell>10</cell>
+      <cell><nbsp/></cell>
+    </row>
+    <row bottom="major">
+      <cell>7</cell>
+      <cell>8</cell>
+      <cell><nbsp/></cell>
+    </row>
+    <row bottom="major">
+      <cell><alert>Total</alert></cell>
+      <cell>70</cell>
+      <cell><nbsp/></cell>
+    </row>
+  </tabular>
+</table>
+
+</page>
+<page>
     <!-- Q1 -->
     <exercise>
         <introduction>
@@ -66,6 +121,10 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
         </task>
     </exercise>
+
+    </page>
+
+    <page>
 
      <!-- Q2 -->
     <exercise>
@@ -117,6 +176,9 @@ Take a deep breath and do your best. You all are amazing!
         </task>
     </exercise>
 
+</page>
+
+<page>
     <!-- Q3 -->
     <exercise>
         <introduction>
@@ -162,6 +224,10 @@ Take a deep breath and do your best. You all are amazing!
         </task>
     </exercise>
 
+</page>
+
+<page>
+
     <!-- Q4 -->
     <exercise>
         <introduction>
@@ -201,7 +267,8 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
         </task>
     </exercise>
-
+</page>
+<page>
     <!-- Q5 -->
     <exercise>
         <introduction>
@@ -220,7 +287,7 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
         </task>
 
-        <task workspace="1in">
+        <task workspace="2in">
             <statement>
                 <p>
                    Find a basis for each of the eigenspaces by hand.
@@ -239,7 +306,7 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
         </task>
 
-        <task workspace="1in">
+        <task>
             <statement>
                 <p>
                    Suppose that <m>B</m> is a <m>2\times 2</m> matrix
@@ -249,11 +316,12 @@ Take a deep breath and do your best. You all are amazing!
                    Write <m>\xvec</m> as a linear combination 
                    of the eigenvectors and then find and sketch <m>B\xvec.</m>
                 </p>
-                <image source="images/final1.png" width="50%"/>
+                <image source="images/final1.png" width="45%"/>
             </statement>
             </task>
     </exercise>
-
+</page>
+<page>
     <!-- Q6 -->
     <exercise>
         <introduction>
@@ -298,7 +366,8 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
         </task>
     </exercise>
-
+</page>
+<page>
     <!-- Q7 -->
     <exercise>
         <introduction>
@@ -332,4 +401,7 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
             </task>
     </exercise>
+    </page>
+
+
 </worksheet>
