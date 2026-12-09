@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<section xml:id="finalWTE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Final Exam - What to Expect</title>
+
+    <paragraphs>
+        <title>General Information</title>
+
+        <p>
+            <ul>
+                <li>
+                    The final exam will be cumulative, focusing on big picture
+                    ideas of the course.
+                </li>
+
+                <li>
+                    You will be able to use Sage in the usual way, so plan to
+                    have your computer with you.
+                    No other resources are permitted.
+                    All cell phones must be put away and inaccessible during the
+                    exam.
+                </li>
+
+                <li>
+                    The final exam is written to be something a well-prepared
+                    student can complete in 90 minutes.
+                    You have 110 minutes to complete the final exam.
+                </li>
+
+                <li>
+                    You will also have an opportunity to retake up to 4 Learning
+                    Targets that you have identified to Dr.
+                    Maggie during the last week of classes.
+                </li>
+
+                <li>
+                    The final exam counts as <m>22\%</m> of your semester grade.
+                    You should study significantly for the final and be
+                    prepared, but if you've been working hard at understanding
+                    all semester, you should be in a great spot.
+                    It's important that you be prepared, well rested, believe
+                    and trust in yourself, and simply do your best.
+                </li>
+
+                <li>
+                    There will be approximately 7 multi-part questions on the
+                    exam that are worth about 10 points each.
+                    Each of the questions will have a <q>theme.</q> For example,
+                    a theme question could be about span and linear independence
+                    and ask several questions that involve connected ideas.
+                </li>
+            </ul>
+        </p>
+    </paragraphs>
+
+    <paragraphs>
+        <title>Possible Themes to Consider</title>
+
+        <p>
+            Here are some possible <q>themes</q> to consider as you try to think
+            about the biggest ideas in the course.
+            This should not be considered a comprehensive list, but instead is
+            meant to emphasize where there might be connections between ideas.
+            <ul>
+                <li>
+                    <term>Solving linear systems of equations:</term> different
+                    notations and formats, the role of linear dependence and
+                    independence among the columns of a coefficient matrix in
+                    determining solution existence and uniqueness, and
+                    applications of linear systems (like those in Lab 1).
+                </li>
+
+                <li>
+                    <term>Linear combinations of vectors:</term> concepts such
+                    as matrix-vector multiplication (<m>A\xvec</m>), linear
+                    (in)dependence, span, and bases are central to linear
+                    algebra, including how we think about the key subspaces
+                    related to <m>\nul(A)</m> and <m>\col(A)</m> and finding
+                    bases for those.
+                    Also, the connection to <m>{A\xvec = \bvec}</m> and
+                    <m>{A\xvec = \zerovec.}</m>
+                </li>
+
+                <li>
+                    <term>Geometric interpretations:</term> a lot of concepts in
+                    linear algebra have visual meaning - such as linear
+                    combinations, span, linear independence, matrix
+                    transformations, change of basis, and eigenvectors.
+                </li>
+
+                <li>
+                    <term>Invertible matrices:</term> the role of matrix
+                    inverses in solving certain matrix equations like
+                    <m>{A\xvec = \bvec}</m>, the connections between being
+                    invertible and other concepts (like pivots, linear
+                    independence, span, and eigenvalues), how invertible
+                    matrices are connected to the notion of <q>basis,</q> the
+                    role of inverse matrices in changing coordinates between
+                    bases, and applications (such as Lab 4).
+                </li>
+
+                <li>
+                    <term>Matrix transformations of the plane:</term> the
+                    definition of a matrix transformation, how we find <m>A</m>
+                    so that <m>{T(\xvec) = A\xvec}</m>, rotation matrices,
+                    composition of transformations, role in computer graphics
+                    (Lab 3).
+                </li>
+
+                <li>
+                    <term>Eigenvalues and eigenvectors:</term> definition and
+                    meaning of eigenvalues and eigenvectors, computing
+                    eigenvalues and eigenvectors, geometric meaning of
+                    eigenvalues and eigenvectors, diagonalizability, and the
+                    role of eigenvalues and eigenvectors in dynamical systems
+                    and Markov chains (Labs 2 and 5).
+                </li>
+            </ul>
+        </p>
+
+        <p>
+            There may be some questions of the form
+            <q>give an example of ...</q>, where some set of conditions is given
+            or <q>Is this students reasoning correct?</q> - note that to be able
+            to give an example, or to be able to evaluate reasoning, you must fully
+            understand the definitions and main ideas.
+            <term> Expect
+            to explain your reasoning and show work.</term>
+        </p>
+
+        <p>
+            You should expect that the questions on the final will be focused on
+            the key ideas of the course.
+            As you study, think about the most significant questions we've
+            considered during the semester and the perspective you have now that
+            the course is finished.
+            Make sure to look at past quizzes, homework problems, summary
+            activities, labs, and our textbook and notes while studying.
+        </p>
+    </paragraphs>
+
+    <paragraphs>
+        <title>To Be Well-prepared for the Final</title>
+
+        <p>
+            <ul>
+                <li>
+                    Spend time studying!
+                    I advise you to spend time working on the noted tasks that
+                    follow and start in small blocks right away.
+                    Do some reflection - what ideas are you least comfortable
+                    with?
+                    How will you seek support to understand them better?
+                </li>
+
+                <li>
+                    Make an outline of the entire course where you note
+                    connections between ideas.
+                    Such an outline should include key definitions and
+                    propositions, as well as important examples.
+                    Making such an outline is time-consuming, but also is one of
+                    the most important things you can do.
+                </li>
+
+                <li>
+                    Review the Learning Targets!
+                    These are good sources for important problems and ideas with
+                    which you need to be familiar.
+                    It is an especially good exercise to <q>re-take</q> each of
+                    the quizzes.
+                    Without looking at your previous work, see if you can
+                    complete the questions without using any additional
+                    assistance.
+                    Often it suffices to just start a question to see if you
+                    have a good sense of what to do.
+                </li>
+
+                <li>
+                    Look over your homework problems and make sure to understand
+                    the connections that are central to these problems.
+                </li>
+
+                <li>
+                    I will provide supplementary review exercises on Blackboard
+                    and in class.
+                    These will help you work on big picture ideas that aren't
+                    organized just around Learning Targets.
+                    And, as we know, the only way to learn mathematics if to do
+                    mathematics - you've got to do practice problems you haven't
+                    seen before.
+                </li>
+            </ul>
+        </p>
+
+        <p>
+            The best approach for final exam studying is doing problems!
+        </p>
+    </paragraphs>
+</section>

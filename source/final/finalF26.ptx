@@ -4,91 +4,332 @@
     <title>Fall 26 - Final Exam - MTH 204</title>
 
     <p>
-        This quiz covers course learning target #1.
-        Read all <term>DIRECTIONS</term> carefully.
-        Good luck!
+       <term> Instructions</term>
+       </p>
+       <p>
+Please explain all of your work thoroughly. That means, as best as you can, show your work and explain
+your reasoning. Write your answers in the spaces provided. 
+</p>
+<p>
+    You may use the page of Sage cells at gvsu.edu/s/0Ng.
+If you use Sage, indicate you did so. If you run
+out of space ask for blank paper.
+</p>
+<p>
+Take a deep breath and do your best. You all are amazing!
     </p>
-    <!-- Q1 Section 1.1 -->
+    <!-- Q1 -->
     <exercise>
         <introduction>
             <p>
-                (First attempt) I can execute the next 2-3 steps of Gaussian
-                elimination by hand that are needed to work toward RREF (and
-                recognize that additional steps are needed to achieve RREF),
-                identify which row operations were used.
-            </p>
-
-            <p>
-                A given linear system has been represented by an augmented
-                matrix and Gaussian elimination has begun.
-                The current state of the process is shown below.
+               <em>(10 points)</em> Remember to explain your answers in each part. If you use Sage,
+                indicate that you have done so, and explain what you have entered.
             </p>
         </introduction>
 
         <task workspace="1in">
             <statement>
                 <p>
-                    Execute the next <term>two</term> row operations that you
-                    would perform to continue the process of Gaussian
-                    elimination, clearly stating your steps by writing the
-                    explicit row operations you did.
-                    You should write at least two additional matrices to show
-                    your work.
+                    Describe the set of vectors <m>\xvec</m> for which 
                     <md>
-                        \left[\begin{array}{ccc|c}
-          1 \amp 7 \amp -2 \amp 12 \\
-          0 \amp 2 \amp -4 \amp 6 \\
-          0 \amp 3 \amp -5 \amp 10 \\
-          \end{array}\right]
+                        \left[\begin{array}{rrr}
+          1 \amp 2 \amp -3 \\
+          0 \amp 2 \amp -4 \\
+          3 \amp 2 \amp -1 \\
+          \end{array}\right] \xvec = \threevec{6}{8}{2}
                     </md>
                 </p>
-            </statement>
-
-            <solution>
                 <p>
-                    There are maybe other possible solutions, but below is the
-                    most straightforward.
-                    <md>
-                        <mrow>
-                  \left[\begin{array}{rrr|r} 
-                    1 \amp 7 \amp -2 \amp 12 \\
-                    0 \amp 2 \amp -4 \amp 6 \\
-                    0 \amp 3 \amp -5 \amp 10 \\
-                  \end{array}\right] \amp \xrightarrow{(\frac{1}{2})(R2) \to R2} \amp \left[\begin{array}{rrr|r} 
-                    1 \amp 7 \amp -2 \amp 12 \\
-                    0 \amp 1 \amp -2 \amp 3 \\
-                    0 \amp 3 \amp -5 \amp 10 \\
-                  \end{array}\right] 
-                  </mrow>
-                        <mrow>
-                  \amp \xrightarrow{(R3 + (-3)R2) \to R3} \amp \left[\begin{array}{rrr|r} 
-                    1 \amp 7 \amp -2 \amp 12 \\
-                    0 \amp 1 \amp -2 \amp 3 \\
-                    0 \amp 0 \amp 1 \amp 1 \\
-                  \end{array}\right] 
-                  </mrow>
-                    </md>
-                </p>
-            </solution>
+                    If there are no solutions, explain why. If there are infinitely many solutions, 
+                    write your answer in parametric form.
+                    </p>
+            </statement>
         </task>
 
         <task workspace="1in">
             <statement>
                 <p>
-                    Based on your final matrix, what would be the next row
-                    operation you would execute to continue Gaussian
-                    elimination?
-                    Simply state the next row operation; you need not perform
-                    it.
+                    Give an example of a <m>3\times 5</m> augmented matrix in reduced
+                    row echelon form representing a consistent linear system and explain
+                    why it's consistent or explain why such a matrix does not exist.
                 </p>
             </statement>
+            </task>
 
-            <solution>
+        <task workspace="1in">
+            <statement>
                 <p>
-                    This will be a step to start the back substitution.
-                    It is <m>2R3 + R2 \to R2</m>.
+                    Give an example of a <m>3\times 5</m> augmented matrix in reduced
+                    row echelon form representing a linear system with a unique solution and explain
+                    why there's a unique solution or explain why such a matrix does not exist.
                 </p>
-            </solution>
+            </statement>
         </task>
+    </exercise>
+
+     <!-- Q2 -->
+    <exercise>
+        <introduction>
+            <p>
+                <em>(10 points)</em> Consider the vectors
+                <md>
+                \vvec_1 = \threevec{2}{1}{2}, \,\,\,\,\,\, \vvec_2 = \threevec{-1}{1}{1}, \,\,\,\,\,\, \vvec_3 = \threevec{1}{5}{7}.
+                </md>
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Regarding the set <m>\mathcal{B} = \{\vvec_1, \vvec_2, \vvec_3\}</m>
+                    of the three vectors above, a person says <em>"<m>\mathcal{B}</m> is a basis 
+                    for <m>\mathbb{R}^3</m> because we have three distinct vectors in <m>\mathbb{R}^3</m>."</em>
+                    </p>
+                    <p>
+                        Is the person correct or incorrect? And is their explanation 
+                        valid or not? Explain and provide justification for your
+                        conclusions.
+                        </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    For the three vectors given above, compare and constrast
+                    <m>\laspan{\vvec_1,\vvec_2,\vvec_3}</m>,  <m>\laspan{\vvec_1,\vvec_2}</m>, and 
+                    <m>\laspan{\vvec_1}</m> by describing the geometric shape that
+                    corresponds to the span of each set. Briefly justify your conclusions.
+                </p>
+            </statement>
+            </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Give an example of a set of three vectors that is a basis
+                    for <m>\mathbb{R}^3</m> that uses exactly two of the given vectors
+                    <m>\vvec_1, \vvec_2, \vvec_3</m> above.  Clearly justify why your
+                    example makes the set a basis, writing to state clearly the 
+                    properties that make the set a basis.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <!-- Q3 -->
+    <exercise>
+        <introduction>
+            <p>
+                <em>(10 points)</em> This question regards matrix transformations.
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Suppose that <m>T: \mathbb{R}^3 \to \mathbb{R}^2</m>
+                   is given by the formula <m>T(\xvec) = A\xvec</m>
+                   for some matrix <m>A.</m> If <m>T(\evec_1) = \twovec{1}{1}</m>,
+                   <m>T(\evec_2) = \twovec{2}{5}</m>, and <m>T(\evec_3) = \twovec{8}{17}</m>,
+                   find <m>T(\yvec)</m> for <m>\yvec = \threevec{4}{1}{-2}.</m>
+                   Clearly show your computations and thinking.
+                        </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Suppose that <m>S: \mathbb{R}^2 \to \mathbb{R}^2</m> is the 
+                   transformation that rotates every vector clockwise by <m>90^o.</m>
+                   Find a matrix <m>B</m> so that <m>S(\xvec) = B\xvec,</m> and determine
+                   <m>S(\yvec)</m> for <m>\yvec = \twovec{2}{4}.</m>
+                   Clearly show your computations and thinking.
+                </p>
+            </statement>
+            </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    For <m>T</m> and <m>S</m> given in parts (a) and (b), let 
+                    <m>M = S \circ T.</m> Find the matrix <m>C</m> such that 
+                    <m>M(\xvec) = C\xvec</m>. For which <m>p</m> and <m>q</m>
+                    is <m>M: \mathbb{R}^p \to \mathbb{R}^q</m>?
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <!-- Q4 -->
+    <exercise>
+        <introduction>
+            <p>
+                <em>(10 points)</em> Suppose that <m>A = PDP^{-1}</m> where
+                <md>
+                P = \left[\begin{array}{rr} 1 \amp -1 \\ 2 \amp -1 \end{array} \right], \,\,\,\,\, D = \left[\begin{array}{rr} 2 \amp 0 \\ 0 \amp -2 \end{array} \right].
+                </md>
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Explain why <m>A</m> is an invertible matrix, without 
+                   first finding <m>A.</m> (You can get partial credit if
+                   you find <m>A</m> first.)
+                        </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Without first finding <m>A</m>, find <m>A^{-1}</m>
+                   and explain your process.
+                </p>
+            </statement>
+            </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Use <m>A^{-1}</m> to solve the equation 
+                    <m>A\xvec = \twovec{48}{68}.</m>
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <!-- Q5 -->
+    <exercise>
+        <introduction>
+            <p>
+                <em>(12 points)</em> Consider the matrix
+                <m> A = \left[\begin{array}{rr} 5 \amp -2 \\ 2 \amp 0 \end{array} \right].</m>
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Find the eigenvalues of <m>A</m> by using the 
+                   characteristic equation (not Sage).
+                        </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Find a basis for each of the eigenspaces by hand.
+                </p>
+            </statement>
+            </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Is <m>A</m> diagonalizable? If so, provide
+                    the matrices <m>P</m> and <m>D</m> that would
+                    be used for the diagonalization.  Make sure to
+                    justify your response.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Suppose that <m>B</m> is a <m>2\times 2</m> matrix
+                   whose eigenvectors <m>\vvec_1</m> and <m>\vvec_2</m>
+                   are shown below.  The associated eigenvalues are 
+                   <m>\lambda_1 = -1</m> and <m>\lambda_2 = 2.</m>
+                   Write <m>\xvec</m> as a linear combination 
+                   of the eigenvectors and then find and sketch <m>B\xvec.</m>
+                </p>
+                <image source="images/final1.png" width="50%"/>
+            </statement>
+            </task>
+    </exercise>
+
+    <!-- Q6 -->
+    <exercise>
+        <introduction>
+            <p>
+                <em>(10 points)</em> Consider the matrix
+                <md> A = \left[\begin{array}{rrrrr} 1 \amp 0 \amp 2 \amp -1 \amp 0 \\
+               -2 \amp 1 \amp -7 \amp 4 \amp 0 \\
+               -1 \amp 0 \amp -2 \amp 1 \amp 1 \\
+               4 \amp 2 \amp 2 \amp 0 \amp -1 \end{array} \right] \sim 
+               \left[\begin{array}{rrrrr} 1 \amp 0 \amp 2 \amp -1 \amp 0 \\
+               0 \amp 1 \amp -3 \amp 2 \amp 0 \\
+               0 \amp 0 \amp 0 \amp 0 \amp 1 \\
+               0 \amp 0 \amp 0 \amp 0 \amp 0 \end{array} \right].</md>
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Write the solution to the equation <m>A\xvec = \zerovec</m>
+                   in parametric form.
+                        </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Identify a basis for <m>\nul(A)</m> and explain how you know
+                   you've found a basis. What is the dimension of <m>\nul(A)?</m>
+                </p>
+            </statement>
+            </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    If <m>\bvec</m> is a vector in <m>\col(A)</m>,
+                    what can you say about the solutions to the
+                    equation <m>A\xvec = \bvec?</m>
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <!-- Q7 -->
+    <exercise>
+        <introduction>
+            <p>
+                <em>(8 points)</em> The vectors
+                <md>
+                \vvec_1 = \fourvec{1}{1}{1}{1}, \,\,\,\,\,\, \vvec_2 = \fourvec{1}{1}{-1}{-1}, \,\,\,\,\,\, \vvec_3 = \fourvec{1}{-1}{0}{0}, \,\,\,\,\,\, \vvec_4 = \fourvec{0}{0}{1}{-1} 
+                </md>
+                form a basis <m>\mathcal{W}</m> for <m>\mathbb{R}^4</m>
+                called the <em>Haar wavelet basis</em>.
+            </p>
+        </introduction>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   If <m>\xvec = \fourvec{2}{-4}{17}{1}</m>,
+                   find <m>\{\xvec\}_{\mathcal{W}}</m>, which is
+                   the vector of Haar wavelet coefficients
+                   of <m>\xvec</m>.
+                        </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   If <m>\{\xvec\}_{\mathcal{W}} = \fourvec{2}{0}{4}{-5}</m>,
+                   find <m>\xvec</m>.
+                </p>
+            </statement>
+            </task>
     </exercise>
 </worksheet>
