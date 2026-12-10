@@ -23,6 +23,18 @@
                     <m>\vvec_2</m>, and <m>\vvec_3</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    We say that <m>\bvec</m> is a linear combination of the
+                    vectors <m>\vvec_1</m>, <m>\vvec_2</m>, and <m>\vvec_3</m>
+                    if there exist scalars <m>c_1</m>, <m>c_2</m>, and
+                    <m>c_3</m> such that
+                    <md>
+                        \bvec = c_1\vvec_1 + c_2\vvec_2 + c_3\vvec_3
+                    </md>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -32,6 +44,46 @@
                     <m>\vvec_1</m>, <m>\vvec_2</m>, and <m>\vvec_3</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    Yes, <m>\bvec</m> is a linear combination of <m>\vvec_1</m>,
+                    <m>\vvec_2</m>, and <m>\vvec_3</m>.
+                    Note that
+                    <m>\bvec = c_1\vvec_1 + c_2\vvec_2 + c_3\vvec_3</m> is a
+                    linear system which we can solve by row reducing an
+                    augmented matrix.
+                </p>
+                <sage>
+                    <input>
+                A = matrix(3,3,[2,1,5,
+                                -1,2,0,
+                                0,2,2])
+                x = vector([0,5,4])
+                A.augment(x).rref()
+                    </input>
+                </sage>
+
+                <p>
+                    The system is consistent so <m>\bvec</m> is a linear combination of the three vectors.
+                    In more detail, <m>c_1 + 2c_3 = -1</m> and
+                    <m>c_2 + c_3 = 2</m> and <m>c_3</m> is free.
+                    So in, parametric form
+                    <md>
+                        <mrow> c_1 = \amp -2c_3 - 1</mrow>
+                        <mrow>c_2 = \amp -c_3 + 2</mrow>
+                        <mrow>c_3 = \amp c_3</mrow>
+                    </md>
+                    Since there are infinitely many solutions to this system,
+                    there are infinitely many ways to write <m>\bvec</m> as a
+                    linear combination of the three vectors.
+                    One way is to choose <m>c_3=0</m> so that <m>c_1 = -1</m>
+                    and <m>c_2 = 2</m>, giving
+                    <md>
+                        \bvec = -1\vvec_1 + 2\vvec_2 + 0\vvec_3.
+                    </md>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -43,6 +95,24 @@
                     is a linear combination of the vectors.
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    As seen in the previous task, there are infinitely many ways
+                    to write <m>\bvec</m> as a linear combination of the three
+                    vectors.
+                    We said way is to choose <m>c_3=0</m> so that
+                    <m>c_1 = -1</m> and <m>c_2 = 2</m>, giving
+                    <md>
+                        \bvec = -1\vvec_1 + 2\vvec_2 + 0\vvec_3.
+                    </md>
+                    We could also choose <m>c_3=1</m> so that <m>c_1 = -3</m>
+                    and <m>c_2 = 1</m>, giving
+                    <md>
+                        \bvec = -3\vvec_1 + 1\vvec_2 + 1\vvec_3.
+                    </md>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1.5in">
@@ -54,6 +124,28 @@
                     <m>\laspan{\vvec_1,\vvec_2,\vvec_3}</m>.
                 </p>
             </statement>
+
+            <solution>
+                <sage>
+                    <input>
+                           A = matrix(3,3,[2,1,5,
+                                -1,2,0,
+                                0,2,2])
+                           A.rref() 
+                    </input>
+                </sage>
+
+                <p>
+                    Since the resulting matrix does not have a pivot in every
+                    row, the vectors <m>\vvec_1</m>, <m>\vvec_2</m>, and
+                    <m>\vvec_3</m> do not span <m>\real^3</m>. (You could get a row indicating
+                    the equation <m>0=1</m>,)
+                    We know <m>\bvec = \threevec054</m> is in <m>\laspan{\vvec_1,\vvec_2,\vvec_3}</m>, so we
+                    can change one coordinate to move off of the plane that <m>\bvec</m>
+                    <m>\laspan{\vvec_1,\vvec_2,\vvec_3}</m> is
+                    <m>\bvec = \threevec{1}{5}{4}</m>. We can confirm by augmenting and row reducing.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -63,6 +155,14 @@
                     <m>\laspan{\vvec_1,\vvec_2,\vvec_3}</m>.
                 </p>
             </statement>
+
+            <solution>
+               <p>
+                The vector <m>\vvec_3</m> is a linear combination of <m>\vvec_1</m> and <m>\vvec_2</m>, so the 
+                span of these three vectors is the same as the span of <m>\vvec_1</m> and <m>\vvec_2</m>. 
+                This means that <m>\laspan{\vvec_1,\vvec_2,\vvec_3}</m> is a plane in <m>\real^3</m>.
+               </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -74,6 +174,16 @@
                     in vector parametric form.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    As in part (b), parametric form
+                    <md>
+                        <mrow> c_1 = \amp -2c_3 - 1</mrow>
+                        <mrow>c_2 = \amp -c_3 + 2</mrow>
+                        <mrow>c_3 = \amp c_3</mrow>
+                    </md>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -85,6 +195,24 @@
                     a basis.
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    A basis for <m>\col(A)</m> is
+                    <md>
+                        \left\{\vvec_1,\vvec_2\right\}.
+                    </md>
+                     This set is a basis because it is linearly independent and
+                    spans <m>\col(A)</m>.
+                    Note that we don't include <m>\vvec_3</m> because it is a linear combination of the other two vectors. That
+                    means that <m>\vvec_3</m> doesn't <q>add a new direction</q> to the span of the three vectors, so we can remove 
+                    it from the set and still have a set that spans <m>\col(A)</m>. Including <m>\vvec_3</m> would 
+                    also make the set linearly dependent, so we don't include it in the basis. The set <m>\{\vvec_1,\vvec_2\}</m> is linearly 
+                    independent because there is a pivot in each column of the matrix <m>[\vvec_1 \,\, \vvec_2</m>
+                </p>
+
+                   
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -94,6 +222,13 @@
                     <m>p</m> is <m>\col(A)</m> a subspace of <m>\real^p</m>?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    The dimension of <m>\col(A)</m> is 2, since the basis has two vectors. 
+                    The subspace <m>\col(A)</m> is a subspace of <m>\real^3</m> since the column vectors 
+                    of <m>A</m>are in <m>\real^3</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -103,6 +238,14 @@
                     Explain your response.
                 </p>
             </statement>
+
+            <solution>
+              <p>  The matrix <m> A </m> is not invertible since <m>A</m> does not 
+                row reduce to the identity matrix. (Lots of connections here - The columns of <m>A</m> are not linearly independent, 
+                as there is not a pivot in every column of <m>A</m>. The columns of <m>A</m> do not span <m>\real^3</m> 
+                since there is not a pivot in every row of <m>A</m>.)
+              </p> 
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -113,6 +256,15 @@
                     <m>A\xvec = \bvec</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    If a vector <m>\bvec</m> is in <m>\col(A)</m>, then the equation <m>A\xvec = \bvec</m> 
+                    has at least one solution. 
+                    Since the columns of <m>A</m> are not linearly independent, this results in infinitely many solutions to 
+                    the equation <m>A\xvec = \bvec</m>.
+                </p>
+            </solution>
         </task>
     </exercise>
 
@@ -132,6 +284,15 @@
                     <m>\col(A)</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    If <m>\rank(A) = 3</m>, then <m>A</m> has 3 pivot positions. 
+                    Since <m>A</m> is a <m>3\times4</m> matrix, 
+                    then <m>\col(A)</m> is a 3-dimensional subspace of <m>\real^3</m>, which means 
+                    <m>\col(A) = \real^3</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -141,6 +302,15 @@
                     <m>\col(A)</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    If <m>\rank(A) = 1</m>, then <m>A</m> has 1 pivot position. 
+                    Since <m>A</m> is a <m>3\times4</m> matrix, 
+                    then <m>\col(A)</m> is a 1-dimensional subspace of <m>\real^3</m>, which means 
+                    <m>\col(A)</m> is a line through the origin in <m>\real^3</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -150,6 +320,13 @@
                     rank is <m>1</m>.
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    A simple example of a <m>3\times4</m> matrix <m>A</m> whose rank is <m>1</m> is
+                    <m>A = \begin{bmatrix} 1 \amp 0 \amp; 0 \amp; 0 \\ 0 \amp; 0 \amp; 0 \amp; 0 \\ 0 \amp; 0 \amp; 0 \amp; 0 \end{bmatrix}</m>.
+                </p>
+            </solution>
         </task>
     </exercise>
 
@@ -166,6 +343,14 @@
                     What is the largest possible value for <m>\rank(A)</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    The largest possible value for <m>\rank(A)</m> is 10, since the rank of a matrix 
+                    (number of pivot positions) cannot 
+                    exceed the number of rows or columns.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -175,6 +360,15 @@
                     you say about <m>\col(A)</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    If <m>\rank(A)</m> is this largest possible value, then <m>A</m> has 10 pivot positions. 
+                    Since <m>A</m> is a <m>10\times15</m> matrix, 
+                    then <m>\col(A)</m> is a 10-dimensional subspace of <m>\real^{10}</m>, which means 
+                    <m>\col(A) = \real^{10}</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -184,6 +378,14 @@
                     largest possible value of <m>\rank(B)</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    The largest possible value of <m>\rank(B)</m> is 10, since the rank of a matrix 
+                    (number of pivot positions) cannot 
+                    exceed the number of rows or columns.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -193,6 +395,15 @@
                     you say about <m>\col(B)</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    If <m>\rank(B)</m> is this largest possible value, then <m>B</m> has 10 pivot positions. 
+                    Since <m>B</m> is a <m>12\times10</m> matrix, 
+                    then <m>\col(B)</m> is a 10-dimensional subspace of <m>\real^{12}</m>, which means 
+                    <m>\col(B) = \real^{10}</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -203,6 +414,14 @@
                     <m>n</m>?
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    If <m>\col(C)=\real^{14}</m>, then <m>C</m> has 14 pivot positions. 
+                    Since <m>C</m> is a <m>14\times n</m> matrix, 
+                    then <m>n \geq 14</m> (otherwise we couldn't have 14 pivot positions).
+                </p>
+            </solution>
         </task>
     </exercise>
 </worksheet>
