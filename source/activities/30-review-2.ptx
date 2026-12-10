@@ -20,6 +20,13 @@
                     inconsistent.
                 </p>
             </statement>
+            <solution>
+                <p>
+                  A linear system is inconsistent if the reduced row echelon form of its augmented matrix has a row of the form <m>[0 \,\, 0 \,\,0\ldots 0 \,\,1]</m> 
+                  since the 1 in the augmented column indicates an equation of the form <m>0 = 1</m>, which is impossible.
+                  One example of a matrix in reduced row echelon form that represents an inconsistent system is:
+                  <md>\begin{bmatrix} 1 \amp 0 \amp 0 \amp 1 \\ 0 \amp 1 \amp 0 \amp 2 \\ 0 \amp 0 \amp 1 \amp 3 \\ 0 \amp 0 \amp 0 \amp 1 \end{bmatrix}.</md>   
+                </p></solution>
         </task>
 
         <task workspace="1in">
@@ -31,6 +38,13 @@
                     Explain your response.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    We can't conclude anything about the number of solutions, there could be 0,1, or infinitely
+                    many solutions. A row of all zeroes in the reduced row echelon form of an augmented matrix indicates that 
+                    one of the equations in the system is redundant, meaning it does not provide any new information about the solution set.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -42,6 +56,14 @@
                     augmented matrix?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    If a linear system has infinitely many solutions, then the reduced row echelon form of 
+                    its augmented matrix will have at least one free variable. 
+                    This means that there will be at least one column in the coefficient matrix 
+                    that does not have a pivot.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -52,6 +74,13 @@
                     with exactly one solution.
                 </p>
             </statement>
+            <solution>
+                <p>
+                One example of a <m>3\times 4</m> matrix in reduced row echelon form that represents a linear system with exactly one solution is:
+                    <md>\begin{bmatrix} 1 \amp 0 \amp 0 \amp 2 \\ 0 \amp 1 \amp 0 \amp 3 \\ 0 \amp 0 \amp 1 \amp 4 \end{bmatrix}.</md>
+                    This matrix has a pivot in every column of the coefficient matrix, indicating that there is a unique solution to the system.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -62,6 +91,14 @@
                     with exactly one solution.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    An example of a <m>4\times 3</m> (augmented) matrix in reduced row echelon form that represents a linear system with exactly one solution is:
+                    <md>\begin{bmatrix} 1 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp 1 \\ 0 \amp 0 \amp 0 \end{bmatrix}.</md>
+                    This matrix has a pivot in every column of the coefficient matrix, and no row that says <m>0=1</m>. 
+                    So no free variables and no contradictions, which means there is exactly one solution.
+                </p>
+            </solution>
         </task>
     </exercise>
 
@@ -85,6 +122,11 @@
                     in vector parametric form.
                 </p>
             </statement>
+            <solution>
+                <p>
+                   a
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -94,6 +136,11 @@
                     dependent?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -108,6 +155,11 @@
                     <m>A</m>.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -117,6 +169,11 @@
                     vectors is linearly dependent.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -126,7 +183,13 @@
                     for this subspace?
                 </p>
             </statement>
+              <solution>
+            <p>
+                
+            </p>
+        </solution>
         </task>
+      
     </exercise>
 
     <exercise workspace="1in">
@@ -144,6 +207,11 @@
                     dependent.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -153,6 +221,11 @@
                     <m>\real^{10}</m>.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -164,6 +237,11 @@
                     the columns of <m>A</m> are linearly independent.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -175,6 +253,11 @@
                     the columns of <m>A</m> are span <m>\real^4</m>.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -186,7 +269,13 @@
                     <m>\det(A)\neq 0</m>.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
+    
     </exercise>
 
     <exercise>
@@ -211,6 +300,11 @@
                     Indicate the vector <m>A\twovec{-2}{2}</m>.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -220,6 +314,11 @@
                     <m>A\xvec = \bvec</m>.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -229,6 +328,11 @@
                     <m>\bcal</m> for <m>\real^2</m>.
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -238,6 +342,12 @@
                     <m>\coords{\xvec}{\bcal} = \twovec14</m>.
                 </p>
             </statement>
+
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -246,6 +356,11 @@
                     What is <m>\coords{\bvec}{\bcal}</m>?
                 </p>
             </statement>
+            <solution>
+                <p>
+                    
+                </p>
+            </solution>
         </task>
     </exercise>
 </worksheet>
