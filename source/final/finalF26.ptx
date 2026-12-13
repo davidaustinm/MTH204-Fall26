@@ -20,8 +20,6 @@ out of space ask for blank paper.
 Take a deep breath and do your best. You all are amazing!
     </p>
 
-    <table xml:id="table-exam-grades">
-  <title>Final Exam Grading</title>
   <tabular halign="center" top="major" bottom="minor" left="minor" right="minor">
     <row header="yes" bottom="major">
       <cell>Question</cell>
@@ -45,22 +43,22 @@ Take a deep breath and do your best. You all are amazing!
     </row>
     <row>
       <cell>4</cell>
-      <cell>10</cell>
-      <cell><nbsp/></cell>
-    </row>
-    <row>
-      <cell>5</cell>
       <cell>12</cell>
       <cell><nbsp/></cell>
     </row>
     <row>
-      <cell>6</cell>
+      <cell>5</cell>
       <cell>10</cell>
+      <cell><nbsp/></cell>
+    </row>
+    <row>
+      <cell>6</cell>
+      <cell>8</cell>
       <cell><nbsp/></cell>
     </row>
     <row bottom="major">
       <cell>7</cell>
-      <cell>8</cell>
+      <cell>10</cell>
       <cell><nbsp/></cell>
     </row>
     <row bottom="major">
@@ -69,7 +67,6 @@ Take a deep breath and do your best. You all are amazing!
       <cell><nbsp/></cell>
     </row>
   </tabular>
-</table>
 
 </page>
 <page>
@@ -226,49 +223,8 @@ Take a deep breath and do your best. You all are amazing!
 
 </page>
 
-<page>
-
-    <!-- Q4 -->
-    <exercise>
-        <introduction>
-            <p>
-                <em>(10 points)</em> Suppose that you have the <em>Vandermond</em> matrix:
-                <md>
-                V = \left[\begin{array}{ccc} 1 \amp a \amp a^2 \\ 1 \amp b \amp b^2 \\ 1 \amp c \amp c^2 \end{array} \right].
-                </md>
-            </p>
-        </introduction>
-
-        <task workspace="1in">
-            <statement>
-                <p>
-                   Use row operations to explain why <m>{\det(V) = (b-a)(c-a)(c-b).}</m>
-                        </p>
-            </statement>
-        </task>
-
-        <task workspace="1in">
-            <statement>
-                <p>
-                   Explain why <m>V</m> is invertible if and only if <m>a, b,</m> and <m>c</m>
-                   are all distinct real numbers.
-                </p>
-            </statement>
-            </task>
-
-        <task workspace="1in">
-            <statement>
-                <p>
-                    Let <m>a = 1, b = 2,</m> and <m>c = 3.</m> Find <m>V^{-1}</m>
-                    and use it to solve the linear system <m>{V\xvec = \threevec{2}{-1}{6}}</m>.
-                </p>
-            </statement>
-        </task>
-    </exercise>
-</page>
-
 <page pages="2">
-    <!-- Q5 -->
+    <!-- Q4 -->
     <exercise>
         <introduction>
             <p>
@@ -321,7 +277,7 @@ Take a deep breath and do your best. You all are amazing!
     </exercise>
 </page>
 <page>
-    <!-- Q6 -->
+    <!-- Q5 -->
     <exercise>
         <introduction>
             <p>
@@ -364,7 +320,7 @@ Take a deep breath and do your best. You all are amazing!
     </exercise>
 </page>
 <page>
-    <!-- Q7 -->
+    <!-- Q6 -->
     <exercise>
         <introduction>
             <p>
@@ -398,6 +354,52 @@ Take a deep breath and do your best. You all are amazing!
             </task>
     </exercise>
     </page>
+
+    <page>
+
+    <!-- Q7 -->
+    <exercise>
+        <introduction>
+            <p>
+                <em>(10 points)</em> Suppose that you have the <em>Vandermond</em> matrix:
+                <md>
+                V = \left[\begin{array}{ccc} 1 \amp a \amp a^2 \\ 1 \amp b \amp b^2 \\ 1 \amp c \amp c^2 \end{array} \right].
+                </md>
+                Note that you can solve each part of this problem independently from the others.
+                However, the ideas are related!
+            </p>
+        </introduction>
+
+        <task workspace="2in">
+            <statement>
+                <p>
+                   Use row operations to explain why <m>{\det(V) = (b-a)(c-a)(c-b).}</m>
+                   </p>
+                    <p>
+                   <em>Remember that <m>{c^2 - a^2 = (c-a)(c+a)}</m> and <m>{b^2 - a^2 = (b-a)(b+a)}</m>.</em>
+                        </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Explain why <m>V</m> is invertible if and only if <m>a, b,</m> and <m>c</m>
+                   are all distinct real numbers.
+                </p>
+            </statement>
+            </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Let <m>a = 1, b = 2,</m> and <m>c = 3.</m> Find <m>V^{-1}</m>
+                    and use it to solve the linear system <m>{V\xvec = \threevec{2}{-1}{6}}</m>.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+</page>
 
 
 </worksheet>
