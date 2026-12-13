@@ -152,7 +152,7 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
         </task>
 
-        <task workspace="1in">
+        <task workspace="2in">
             <statement>
                 <p>
                     For the three vectors given above, compare and constrast
@@ -190,11 +190,11 @@ Take a deep breath and do your best. You all are amazing!
         <task workspace="1in">
             <statement>
                 <p>
-                   Suppose that <m>T: \mathbb{R}^3 \to \mathbb{R}^2</m>
-                   is given by the formula <m>T(\xvec) = A\xvec</m>
-                   for some matrix <m>A.</m> If <m>T(\evec_1) = \twovec{1}{1}</m>,
-                   <m>T(\evec_2) = \twovec{2}{5}</m>, and <m>T(\evec_3) = \twovec{8}{17}</m>,
-                   find <m>T(\yvec)</m> for <m>\yvec = \threevec{4}{1}{-2}.</m>
+                   Suppose that <m>{T: \mathbb{R}^3 \to \mathbb{R}^2}</m>
+                   is given by the formula <m>{T(\xvec) = A\xvec}</m>
+                   for some matrix <m>A.</m> If <m>{T(\evec_1) = \twovec{1}{1}}</m>,
+                   <m>{T(\evec_2) = \twovec{2}{5}}</m>, and <m>{T(\evec_3) = \twovec{8}{17}}</m>,
+                   find <m>T(\yvec)</m> for <m>{\yvec = \threevec{4}{1}{-2}.}</m>
                    Clearly show your computations and thinking.
                         </p>
             </statement>
@@ -203,10 +203,10 @@ Take a deep breath and do your best. You all are amazing!
         <task workspace="1in">
             <statement>
                 <p>
-                   Suppose that <m>S: \mathbb{R}^2 \to \mathbb{R}^2</m> is the 
+                   Suppose that <m>{S: \mathbb{R}^2 \to \mathbb{R}^2}</m> is the 
                    transformation that rotates every vector clockwise by <m>90^o.</m>
-                   Find a matrix <m>B</m> so that <m>S(\xvec) = B\xvec,</m> and determine
-                   <m>S(\yvec)</m> for <m>\yvec = \twovec{2}{4}.</m>
+                   Find a matrix <m>B</m> so that <m>{S(\xvec) = B\xvec,}</m> and determine
+                   <m>S(\yvec)</m> for <m>{\yvec = \twovec{2}{4}.}</m>
                    Clearly show your computations and thinking.
                 </p>
             </statement>
@@ -216,9 +216,9 @@ Take a deep breath and do your best. You all are amazing!
             <statement>
                 <p>
                     For <m>T</m> and <m>S</m> given in parts (a) and (b), let 
-                    <m>M = S \circ T.</m> Find the matrix <m>C</m> such that 
-                    <m>M(\xvec) = C\xvec</m>. For which <m>p</m> and <m>q</m>
-                    is <m>M: \mathbb{R}^p \to \mathbb{R}^q</m>?
+                    <m>{M = S \circ T.}</m> Find the matrix <m>C</m> such that 
+                    <m>{M(\xvec) = C\xvec}</m>. For which <m>p</m> and <m>q</m>
+                    is <m>{M: \mathbb{R}^p \to \mathbb{R}^q}</m>?
                 </p>
             </statement>
         </task>
@@ -232,9 +232,9 @@ Take a deep breath and do your best. You all are amazing!
     <exercise>
         <introduction>
             <p>
-                <em>(10 points)</em> Suppose that <m>A = PDP^{-1}</m> where
+                <em>(10 points)</em> Suppose that you have the <em>Vandermond</em> matrix:
                 <md>
-                P = \left[\begin{array}{rr} 1 \amp -1 \\ 2 \amp -1 \end{array} \right], \,\,\,\,\, D = \left[\begin{array}{rr} 2 \amp 0 \\ 0 \amp -2 \end{array} \right].
+                V = \left[\begin{array}{ccc} 1 \amp a \amp a^2 \\ 1 \amp b \amp b^2 \\ 1 \amp c \amp c^2 \end{array} \right].
                 </md>
             </p>
         </introduction>
@@ -242,9 +242,7 @@ Take a deep breath and do your best. You all are amazing!
         <task workspace="1in">
             <statement>
                 <p>
-                   Explain why <m>A</m> is an invertible matrix, without 
-                   first finding <m>A.</m> (You can get partial credit if
-                   you find <m>A</m> first.)
+                   Use row operations to explain why <m>{\det(V) = (b-a)(c-a)(c-b).}</m>
                         </p>
             </statement>
         </task>
@@ -252,8 +250,8 @@ Take a deep breath and do your best. You all are amazing!
         <task workspace="1in">
             <statement>
                 <p>
-                   Without first finding <m>A</m>, find <m>A^{-1}</m>
-                   and explain your process.
+                   Explain why <m>V</m> is invertible if and only if <m>a, b,</m> and <m>c</m>
+                   are all distinct real numbers.
                 </p>
             </statement>
             </task>
@@ -261,14 +259,15 @@ Take a deep breath and do your best. You all are amazing!
         <task workspace="1in">
             <statement>
                 <p>
-                    Use <m>A^{-1}</m> to solve the equation 
-                    <m>A\xvec = \twovec{48}{68}.</m>
+                    Let <m>a = 1, b = 2,</m> and <m>c = 3.</m> Find <m>V^{-1}</m>
+                    and use it to solve the linear system <m>{V\xvec = \threevec{2}{-1}{6}}</m>.
                 </p>
             </statement>
         </task>
     </exercise>
 </page>
-<page>
+
+<page pages="2">
     <!-- Q5 -->
     <exercise>
         <introduction>
@@ -287,7 +286,7 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
         </task>
 
-        <task workspace="2in">
+        <task workspace="3in">
             <statement>
                 <p>
                    Find a basis for each of the eigenspaces by hand.
@@ -295,7 +294,7 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
             </task>
 
-        <task workspace="1in">
+        <task workspace="2in">
             <statement>
                 <p>
                     Is <m>A</m> diagonalizable? If so, provide
@@ -306,7 +305,7 @@ Take a deep breath and do your best. You all are amazing!
             </statement>
         </task>
 
-        <task>
+        <task workspace="2in">
             <statement>
                 <p>
                    Suppose that <m>B</m> is a <m>2\times 2</m> matrix
@@ -327,14 +326,9 @@ Take a deep breath and do your best. You all are amazing!
         <introduction>
             <p>
                 <em>(10 points)</em> Consider the matrix
-                <md> A = \left[\begin{array}{rrrrr} 1 \amp 0 \amp 2 \amp -1 \amp 0 \\
-               -2 \amp 1 \amp -7 \amp 4 \amp 0 \\
-               -1 \amp 0 \amp -2 \amp 1 \amp 1 \\
-               4 \amp 2 \amp 2 \amp 0 \amp -1 \end{array} \right] \sim 
-               \left[\begin{array}{rrrrr} 1 \amp 0 \amp 2 \amp -1 \amp 0 \\
-               0 \amp 1 \amp -3 \amp 2 \amp 0 \\
-               0 \amp 0 \amp 0 \amp 0 \amp 1 \\
-               0 \amp 0 \amp 0 \amp 0 \amp 0 \end{array} \right].</md>
+                <md> A = \left[\begin{array}{rrrrr} 1 \amp -1 \amp 0 \amp 2 \amp -1 \\
+               -3 \amp 2 \amp 0 \amp -3 \amp 2 \\
+               6 \amp -2 \amp 0 \amp 4 \amp -6 \end{array} \right].</md>
             </p>
         </introduction>
 
