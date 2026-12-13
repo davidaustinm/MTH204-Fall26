@@ -39,8 +39,8 @@ lang: "en-US",
 <meta name="twitter:description" content="MATH 204 Fall 2026">
 <meta property="og:description" content="MATH 204 Fall 2026">
 <meta name="twitter:card" content="summary">
-<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
-<!--** Runestone components to run locally in reader's browser **-->
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
 <script type="text/javascript">
@@ -51,25 +51,26 @@ eBookConfig.course = 'PTX_Course_Title_Here';
 eBookConfig.basecourse = 'PTX_Base_Course';
 eBookConfig.isLoggedIn = false;
 eBookConfig.email = '';
-eBookConfig.isInstructor = false;
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
-eBookConfig.readings = null;
-eBookConfig.activities = null;
-eBookConfig.downloadsEnabled = false;
-eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
-eBookConfig.build_info = "";
-eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.5';
-eBookConfig.jobehost = '';
-eBookConfig.proxyuri_runs = '';
-eBookConfig.proxyuri_files = '';
-eBookConfig.enable_chatcodes =  false;
+eBookConfig.runestone_version = '8.4.6';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/diagcess/diagcess.js"></script><script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://sagecell.sagemath.org/static/embedded_sagecell.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script><script>// Make *any* div with class 'sagecell-sage' an executable Sage cell
+// Their results will be linked, only within language type
+sagecell.makeSagecell({
+  "inputLocation": "div.sagecell-sage",
+  "linked": true,
+  "linkKey": "linked-sage",
+  "autoeval": false,
+  "languages": [
+    "sage"
+  ],
+  "evalButtonText": "Evaluate (Sage)"
+});
 </script>
 </head>
 <body class="pretext book ignore-math">
@@ -365,6 +366,7 @@ eBookConfig.enable_chatcodes =  false;
 <option value="andika">Andika</option></select>
 </div>
 </div>
+<div class="ptx-print-options-group hide-solutions-options"><div class="hide-option"><label for="hide-solution-checkbox"><input type="checkbox" id="hide-solution-checkbox"><span>Hide solutions</span></label></div></div>
 <div class="ptx-print-options-group header-footer-options">
 <div class="header-option">
 <span class="title">Print headers</span><label><input type="checkbox" id="print-first-page-header-checkbox" checked><span>First page</span></label><label><input type="checkbox" id="print-running-header-checkbox" checked><span>Running</span></label>
@@ -398,11 +400,57 @@ eBookConfig.enable_chatcodes =  false;
 <article class="task exercise-like" id="activities-32-2-2"><h3 class="heading"><span class="codenumber">(a)</span></h3>
 <div class="para" id="activities-32-2-2-1-1">What does it mean to say that a vector <span class="process-math">\(\bvec\)</span> is a linear combination of the vectors <span class="process-math">\(\vvec_1\text{,}\)</span> <span class="process-math">\(\vvec_2\text{,}\)</span> and <span class="process-math">\(\vvec_3\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-2-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities-32-2-2-2-1">
+<div class="para">We say that <span class="process-math">\(\bvec\)</span> is a linear combination of the vectors <span class="process-math">\(\vvec_1\text{,}\)</span> <span class="process-math">\(\vvec_2\text{,}\)</span> and <span class="process-math">\(\vvec_3\)</span> if there exist scalars <span class="process-math">\(c_1\text{,}\)</span> <span class="process-math">\(c_2\text{,}\)</span> and <span class="process-math">\(c_3\)</span> such that</div>
+<div class="displaymath process-math" id="activities-32-2-2-2-1-8">
+\begin{equation*}
+\bvec = c_1\vvec_1 + c_2\vvec_2 + c_3\vvec_3
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.a.1"><a tabindex="-1" href="#activities-32-2-2-2" title="Copy heading and permalink for Solution 1.a.1" aria-label="Copy heading and permalink for Solution 1.a.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.a"><a tabindex="-1" href="#activities-32-2-2" title="Copy heading and permalink for Task 1.a" aria-label="Copy heading and permalink for Task 1.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-2-3"><h3 class="heading"><span class="codenumber">(b)</span></h3>
 <div class="para" id="activities-32-2-3-1-1">If <span class="process-math">\(\bvec=\threevec054\)</span> a linear combination of <span class="process-math">\(\vvec_1\text{,}\)</span> <span class="process-math">\(\vvec_2\text{,}\)</span> and <span class="process-math">\(\vvec_3\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities-32-2-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-2-3-2-1">Yes, <span class="process-math">\(\bvec\)</span> is a linear combination of <span class="process-math">\(\vvec_1\text{,}\)</span> <span class="process-math">\(\vvec_2\text{,}\)</span> and <span class="process-math">\(\vvec_3\text{.}\)</span> Note that <span class="process-math">\(\bvec = c_1\vvec_1 + c_2\vvec_2 + c_3\vvec_3\)</span> is a linear system which we can solve by row reducing an augmented matrix.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div id="activities-32-2-3-2-2" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">A = matrix(3,3,[2,1,5,
+                -1,2,0,
+                0,2,2])
+x = vector([0,5,4])
+A.augment(x).rref()
+</script></div>
+<div class="para logical" id="activities-32-2-3-2-3">
+<div class="para">The system is consistent so <span class="process-math">\(\bvec\)</span> is a linear combination of the three vectors. In more detail, <span class="process-math">\(c_1 + 2c_3 = -1\)</span> and <span class="process-math">\(c_2 + c_3 = 2\)</span> and <span class="process-math">\(c_3\)</span> is free. So in, parametric form</div>
+<div class="displaymath process-math" id="activities-32-2-3-2-3-5">
+\begin{align*}
+c_1 = \amp -2c_3 - 1\\
+c_2 = \amp -c_3 + 2\\
+c_3 = \amp c_3
+\end{align*}
+</div>
+<div class="para">Since there are infinitely many solutions to this system, there are infinitely many ways to write <span class="process-math">\(\bvec\)</span> as a linear combination of the three vectors. One way is to choose <span class="process-math">\(c_3=0\)</span> so that <span class="process-math">\(c_1 = -1\)</span> and <span class="process-math">\(c_2 = 2\text{,}\)</span> giving</div>
+<div class="displaymath process-math" id="activities-32-2-3-2-3-10">
+\begin{equation*}
+\bvec = -1\vvec_1 + 2\vvec_2 + 0\vvec_3.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.b.1"><a tabindex="-1" href="#activities-32-2-3-2" title="Copy heading and permalink for Solution 1.b.1" aria-label="Copy heading and permalink for Solution 1.b.1">🔗</a></div>
+</div></details>
 </div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.b"><a tabindex="-1" href="#activities-32-2-3" title="Copy heading and permalink for Task 1.b" aria-label="Copy heading and permalink for Task 1.b">🔗</a></div>
@@ -410,11 +458,45 @@ eBookConfig.enable_chatcodes =  false;
 <article class="task exercise-like" id="activities-32-2-4"><h3 class="heading"><span class="codenumber">(c)</span></h3>
 <div class="para" id="activities-32-2-4-1-1">In how many ways can <span class="process-math">\(\bvec\)</span> be written as a linear combination of these three vectors? If more than one, demonstrate two ways in which <span class="process-math">\(\bvec\)</span> is a linear combination of the vectors.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-2-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities-32-2-4-2-1">
+<div class="para">As seen in the previous task, there are infinitely many ways to write <span class="process-math">\(\bvec\)</span> as a linear combination of the three vectors. We said way is to choose <span class="process-math">\(c_3=0\)</span> so that <span class="process-math">\(c_1 = -1\)</span> and <span class="process-math">\(c_2 = 2\text{,}\)</span> giving</div>
+<div class="displaymath process-math" id="activities-32-2-4-2-1-5">
+\begin{equation*}
+\bvec = -1\vvec_1 + 2\vvec_2 + 0\vvec_3.
+\end{equation*}
+</div>
+<div class="para">We could also choose <span class="process-math">\(c_3=1\)</span> so that <span class="process-math">\(c_1 = -3\)</span> and <span class="process-math">\(c_2 = 1\text{,}\)</span> giving</div>
+<div class="displaymath process-math" id="activities-32-2-4-2-1-9">
+\begin{equation*}
+\bvec = -3\vvec_1 + 1\vvec_2 + 1\vvec_3.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.c.1"><a tabindex="-1" href="#activities-32-2-4-2" title="Copy heading and permalink for Solution 1.c.1" aria-label="Copy heading and permalink for Solution 1.c.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.c"><a tabindex="-1" href="#activities-32-2-4" title="Copy heading and permalink for Task 1.c" aria-label="Copy heading and permalink for Task 1.c">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-2-5"><h3 class="heading"><span class="codenumber">(d)</span></h3>
 <div class="para" id="activities-32-2-5-1-1">Do the vectors <span class="process-math">\(\vvec_1\text{,}\)</span> <span class="process-math">\(\vvec_2\text{,}\)</span> <span class="process-math">\(\vvec_3\)</span> span <span class="process-math">\(\real^3\text{?}\)</span> If not, find a vector that is not in <span class="process-math">\(\laspan{\vvec_1,\vvec_2,\vvec_3}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities-32-2-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div id="activities-32-2-5-2-1" class="ptx-sagecell sagecell-sage"><script type="text/x-sage">A = matrix(3,3,[2,1,5,
+     -1,2,0,
+     0,2,2])
+A.rref()
+</script></div>
+<div class="para" id="activities-32-2-5-2-2">Since the resulting matrix does not have a pivot in every row, the vectors <span class="process-math">\(\vvec_1\text{,}\)</span> <span class="process-math">\(\vvec_2\text{,}\)</span> and <span class="process-math">\(\vvec_3\)</span> do not span <span class="process-math">\(\real^3\text{.}\)</span> (You could get a row indicating the equation <span class="process-math">\(0=1\text{,}\)</span>) We know <span class="process-math">\(\bvec = \threevec054\)</span> is in <span class="process-math">\(\laspan{\vvec_1,\vvec_2,\vvec_3}\text{,}\)</span> so we can change one coordinate to move off of the plane that <span class="process-math">\(\bvec\)</span> <span class="process-math">\(\laspan{\vvec_1,\vvec_2,\vvec_3}\)</span> is <span class="process-math">\(\bvec = \threevec{1}{5}{4}\text{.}\)</span> We can confirm by augmenting and row reducing.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.d.1"><a tabindex="-1" href="#activities-32-2-5-2" title="Copy heading and permalink for Solution 1.d.1" aria-label="Copy heading and permalink for Solution 1.d.1">🔗</a></div>
+</div></details>
 </div>
 <div class="workspace" data-space="1.5in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.d"><a tabindex="-1" href="#activities-32-2-5" title="Copy heading and permalink for Task 1.d" aria-label="Copy heading and permalink for Task 1.d">🔗</a></div>
@@ -422,11 +504,36 @@ eBookConfig.enable_chatcodes =  false;
 <article class="task exercise-like" id="activities-32-2-6"><h3 class="heading"><span class="codenumber">(e)</span></h3>
 <div class="para" id="activities-32-2-6-1-1">Give a geometric description of <span class="process-math">\(\laspan{\vvec_1,\vvec_2,\vvec_3}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-2-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-2-6-2-1">The vector <span class="process-math">\(\vvec_3\)</span> is a linear combination of <span class="process-math">\(\vvec_1\)</span> and <span class="process-math">\(\vvec_2\text{,}\)</span> so the span of these three vectors is the same as the span of <span class="process-math">\(\vvec_1\)</span> and <span class="process-math">\(\vvec_2\text{.}\)</span> This means that <span class="process-math">\(\laspan{\vvec_1,\vvec_2,\vvec_3}\)</span> is a plane in <span class="process-math">\(\real^3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.e.1"><a tabindex="-1" href="#activities-32-2-6-2" title="Copy heading and permalink for Solution 1.e.1" aria-label="Copy heading and permalink for Solution 1.e.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.e"><a tabindex="-1" href="#activities-32-2-6" title="Copy heading and permalink for Task 1.e" aria-label="Copy heading and permalink for Task 1.e">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-2-7"><h3 class="heading"><span class="codenumber">(f)</span></h3>
 <div class="para" id="activities-32-2-7-1-1">If <span class="process-math">\(A = \begin{bmatrix}\vvec_1 \amp \vvec_2 \amp \vvec_3 \end{bmatrix}\text{,}\)</span> write the solution set of the equation <span class="process-math">\(A\xvec = \bvec\)</span> in vector parametric form.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities-32-2-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities-32-2-7-2-1">
+<div class="para">As in part (b), parametric form</div>
+<div class="displaymath process-math" id="activities-32-2-7-2-1-1">
+\begin{align*}
+c_1 = \amp -2c_3 - 1\\
+c_2 = \amp -c_3 + 2\\
+c_3 = \amp c_3
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.f.1"><a tabindex="-1" href="#activities-32-2-7-2" title="Copy heading and permalink for Solution 1.f.1" aria-label="Copy heading and permalink for Solution 1.f.1">🔗</a></div>
+</div></details>
 </div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.f"><a tabindex="-1" href="#activities-32-2-7" title="Copy heading and permalink for Task 1.f" aria-label="Copy heading and permalink for Task 1.f">🔗</a></div>
@@ -434,11 +541,36 @@ eBookConfig.enable_chatcodes =  false;
 <article class="task exercise-like" id="activities-32-2-8"><h3 class="heading"><span class="codenumber">(g)</span></h3>
 <div class="para" id="activities-32-2-8-1-1">Remember that <span class="process-math">\(\col(A)\)</span> is the subspace that is the span of the columns of <span class="process-math">\(A\text{.}\)</span> Find a basis for <span class="process-math">\(\col(A)\)</span> and explain why your set is a basis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-2-8-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="activities-32-2-8-2-1">
+<div class="para">A basis for <span class="process-math">\(\col(A)\)</span> is</div>
+<div class="displaymath process-math" id="activities-32-2-8-2-1-2">
+\begin{equation*}
+\left\{\vvec_1,\vvec_2\right\}.
+\end{equation*}
+</div>
+<div class="para">This set is a basis because it is linearly independent and spans <span class="process-math">\(\col(A)\text{.}\)</span> Note that we don’t include <span class="process-math">\(\vvec_3\)</span> because it is a linear combination of the other two vectors. That means that <span class="process-math">\(\vvec_3\)</span> doesn’t “add a new direction” to the span of the three vectors, so we can remove it from the set and still have a set that spans <span class="process-math">\(\col(A)\text{.}\)</span> Including <span class="process-math">\(\vvec_3\)</span> would also make the set linearly dependent, so we don’t include it in the basis. The set <span class="process-math">\(\{\vvec_1,\vvec_2\}\)</span> is linearly independent because there is a pivot in each column of the matrix <span class="process-math">\([\vvec_1 \,\, \vvec_2\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.g.1"><a tabindex="-1" href="#activities-32-2-8-2" title="Copy heading and permalink for Solution 1.g.1" aria-label="Copy heading and permalink for Solution 1.g.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.g"><a tabindex="-1" href="#activities-32-2-8" title="Copy heading and permalink for Task 1.g" aria-label="Copy heading and permalink for Task 1.g">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-2-9"><h3 class="heading"><span class="codenumber">(h)</span></h3>
 <div class="para" id="activities-32-2-9-1-1">What is the dimension of <span class="process-math">\(\col(A)\)</span> and for which <span class="process-math">\(p\)</span> is <span class="process-math">\(\col(A)\)</span> a subspace of <span class="process-math">\(\real^p\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities-32-2-9-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-2-9-2-1">The dimension of <span class="process-math">\(\col(A)\)</span> is 2, since the basis has two vectors. The subspace <span class="process-math">\(\col(A)\)</span> is a subspace of <span class="process-math">\(\real^3\)</span> since the column vectors of <span class="process-math">\(A\)</span>are in <span class="process-math">\(\real^3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.h.1"><a tabindex="-1" href="#activities-32-2-9-2" title="Copy heading and permalink for Solution 1.h.1" aria-label="Copy heading and permalink for Solution 1.h.1">🔗</a></div>
+</div></details>
 </div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.h"><a tabindex="-1" href="#activities-32-2-9" title="Copy heading and permalink for Task 1.h" aria-label="Copy heading and permalink for Task 1.h">🔗</a></div>
@@ -446,11 +578,27 @@ eBookConfig.enable_chatcodes =  false;
 <article class="task exercise-like" id="activities-32-2-10"><h3 class="heading"><span class="codenumber">(i)</span></h3>
 <div class="para" id="activities-32-2-10-1-1">Is the matrix <span class="process-math">\(A\)</span> invertible? Explain your response.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-2-10-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-2-10-2-1">The matrix <span class="process-math">\(A \)</span> is not invertible since <span class="process-math">\(A\)</span> does not row reduce to the identity matrix. (Lots of connections here - The columns of <span class="process-math">\(A\)</span> are not linearly independent, as there is not a pivot in every column of <span class="process-math">\(A\text{.}\)</span> The columns of <span class="process-math">\(A\)</span> do not span <span class="process-math">\(\real^3\)</span> since there is not a pivot in every row of <span class="process-math">\(A\text{.}\)</span>)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-10-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.i.1"><a tabindex="-1" href="#activities-32-2-10-2" title="Copy heading and permalink for Solution 1.i.1" aria-label="Copy heading and permalink for Solution 1.i.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.i"><a tabindex="-1" href="#activities-32-2-10" title="Copy heading and permalink for Task 1.i" aria-label="Copy heading and permalink for Task 1.i">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-2-11"><h3 class="heading"><span class="codenumber">(j)</span></h3>
 <div class="para" id="activities-32-2-11-1-1">If a vector <span class="process-math">\(\bvec\)</span> is in <span class="process-math">\(\col(A)\text{,}\)</span> what can you say about the set of solutions to the equation <span class="process-math">\(A\xvec = \bvec\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-11-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities-32-2-11-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-2-11-2-1">If a vector <span class="process-math">\(\bvec\)</span> is in <span class="process-math">\(\col(A)\text{,}\)</span> then the equation <span class="process-math">\(A\xvec = \bvec\)</span> has at least one solution. Since the columns of <span class="process-math">\(A\)</span> are not linearly independent, this results in infinitely many solutions to the equation <span class="process-math">\(A\xvec = \bvec\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-2-11-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.j.1"><a tabindex="-1" href="#activities-32-2-11-2" title="Copy heading and permalink for Solution 1.j.1" aria-label="Copy heading and permalink for Solution 1.j.1">🔗</a></div>
+</div></details>
 </div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.j"><a tabindex="-1" href="#activities-32-2-11" title="Copy heading and permalink for Task 1.j" aria-label="Copy heading and permalink for Task 1.j">🔗</a></div>
@@ -464,17 +612,41 @@ eBookConfig.enable_chatcodes =  false;
 <article class="task exercise-like" id="activities-32-3-2"><h3 class="heading"><span class="codenumber">(a)</span></h3>
 <div class="para" id="activities-32-3-2-1-1">If <span class="process-math">\(\rank(A) = 3\text{,}\)</span> what can you say about <span class="process-math">\(\col(A)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-3-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-3-2-2-1">If <span class="process-math">\(\rank(A) = 3\text{,}\)</span> then <span class="process-math">\(A\)</span> has 3 pivot positions. Since <span class="process-math">\(A\)</span> is a <span class="process-math">\(3\times4\)</span> matrix, then <span class="process-math">\(\col(A)\)</span> is a 3-dimensional subspace of <span class="process-math">\(\real^3\text{,}\)</span> which means <span class="process-math">\(\col(A) = \real^3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 2.a.1"><a tabindex="-1" href="#activities-32-3-2-2" title="Copy heading and permalink for Solution 2.a.1" aria-label="Copy heading and permalink for Solution 2.a.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 2.a"><a tabindex="-1" href="#activities-32-3-2" title="Copy heading and permalink for Task 2.a" aria-label="Copy heading and permalink for Task 2.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-3-3"><h3 class="heading"><span class="codenumber">(b)</span></h3>
 <div class="para" id="activities-32-3-3-1-1">If <span class="process-math">\(\rank(A) = 1\text{,}\)</span> what can you say about <span class="process-math">\(\col(A)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-3-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-3-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-3-3-2-1">If <span class="process-math">\(\rank(A) = 1\text{,}\)</span> then <span class="process-math">\(A\)</span> has 1 pivot position. Since <span class="process-math">\(A\)</span> is a <span class="process-math">\(3\times4\)</span> matrix, then <span class="process-math">\(\col(A)\)</span> is a 1-dimensional subspace of <span class="process-math">\(\real^3\text{,}\)</span> which means <span class="process-math">\(\col(A)\)</span> is a line through the origin in <span class="process-math">\(\real^3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-3-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 2.b.1"><a tabindex="-1" href="#activities-32-3-3-2" title="Copy heading and permalink for Solution 2.b.1" aria-label="Copy heading and permalink for Solution 2.b.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 2.b"><a tabindex="-1" href="#activities-32-3-3" title="Copy heading and permalink for Task 2.b" aria-label="Copy heading and permalink for Task 2.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-3-4"><h3 class="heading"><span class="codenumber">(c)</span></h3>
 <div class="para" id="activities-32-3-4-1-1">Give an example of a <span class="process-math">\(3\times4\)</span> matrix <span class="process-math">\(A\)</span> whose rank is <span class="process-math">\(1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-3-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities-32-3-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-3-4-2-1">A simple example of a <span class="process-math">\(3\times4\)</span> matrix <span class="process-math">\(A\)</span> whose rank is <span class="process-math">\(1\)</span> is <span class="process-math">\(A = \begin{bmatrix} 1 \amp 0 \amp; 0 \amp; 0 \\ 0 \amp; 0 \amp; 0 \amp; 0 \\ 0 \amp; 0 \amp; 0 \amp; 0 \end{bmatrix}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-3-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 2.c.1"><a tabindex="-1" href="#activities-32-3-4-2" title="Copy heading and permalink for Solution 2.c.1" aria-label="Copy heading and permalink for Solution 2.c.1">🔗</a></div>
+</div></details>
 </div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 2.c"><a tabindex="-1" href="#activities-32-3-4" title="Copy heading and permalink for Task 2.c" aria-label="Copy heading and permalink for Task 2.c">🔗</a></div>
@@ -488,11 +660,27 @@ eBookConfig.enable_chatcodes =  false;
 <article class="task exercise-like" id="activities-32-4-2"><h3 class="heading"><span class="codenumber">(a)</span></h3>
 <div class="para" id="activities-32-4-2-1-1">What is the largest possible value for <span class="process-math">\(\rank(A)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-4-2-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-4-2-2-1">The largest possible value for <span class="process-math">\(\rank(A)\)</span> is 10, since the rank of a matrix (number of pivot positions) cannot exceed the number of rows or columns.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.a.1"><a tabindex="-1" href="#activities-32-4-2-2" title="Copy heading and permalink for Solution 3.a.1" aria-label="Copy heading and permalink for Solution 3.a.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 3.a"><a tabindex="-1" href="#activities-32-4-2" title="Copy heading and permalink for Task 3.a" aria-label="Copy heading and permalink for Task 3.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-4-3"><h3 class="heading"><span class="codenumber">(b)</span></h3>
 <div class="para" id="activities-32-4-3-1-1">If <span class="process-math">\(\rank(A)\)</span> is this largest possible value, what can you say about <span class="process-math">\(\col(A)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities-32-4-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-4-3-2-1">If <span class="process-math">\(\rank(A)\)</span> is this largest possible value, then <span class="process-math">\(A\)</span> has 10 pivot positions. Since <span class="process-math">\(A\)</span> is a <span class="process-math">\(10\times15\)</span> matrix, then <span class="process-math">\(\col(A)\)</span> is a 10-dimensional subspace of <span class="process-math">\(\real^{10}\text{,}\)</span> which means <span class="process-math">\(\col(A) = \real^{10}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.b.1"><a tabindex="-1" href="#activities-32-4-3-2" title="Copy heading and permalink for Solution 3.b.1" aria-label="Copy heading and permalink for Solution 3.b.1">🔗</a></div>
+</div></details>
 </div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 3.b"><a tabindex="-1" href="#activities-32-4-3" title="Copy heading and permalink for Task 3.b" aria-label="Copy heading and permalink for Task 3.b">🔗</a></div>
@@ -500,17 +688,41 @@ eBookConfig.enable_chatcodes =  false;
 <article class="task exercise-like" id="activities-32-4-4"><h3 class="heading"><span class="codenumber">(c)</span></h3>
 <div class="para" id="activities-32-4-4-1-1">If <span class="process-math">\(B\)</span> is a <span class="process-math">\(12\times10\)</span> matrix, what is the largest possible value of <span class="process-math">\(\rank(B)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-4-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-4-4-2-1">The largest possible value of <span class="process-math">\(\rank(B)\)</span> is 10, since the rank of a matrix (number of pivot positions) cannot exceed the number of rows or columns.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.c.1"><a tabindex="-1" href="#activities-32-4-4-2" title="Copy heading and permalink for Solution 3.c.1" aria-label="Copy heading and permalink for Solution 3.c.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 3.c"><a tabindex="-1" href="#activities-32-4-4" title="Copy heading and permalink for Task 3.c" aria-label="Copy heading and permalink for Task 3.c">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-4-5"><h3 class="heading"><span class="codenumber">(d)</span></h3>
 <div class="para" id="activities-32-4-5-1-1">If <span class="process-math">\(\rank(B)\)</span> is this largest possible value, what can you say about <span class="process-math">\(\col(B)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="solutions">
+<details id="activities-32-4-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-4-5-2-1">If <span class="process-math">\(\rank(B)\)</span> is this largest possible value, then <span class="process-math">\(B\)</span> has 10 pivot positions. Since <span class="process-math">\(B\)</span> is a <span class="process-math">\(12\times10\)</span> matrix, then <span class="process-math">\(\col(B)\)</span> is a 10-dimensional subspace of <span class="process-math">\(\real^{12}\text{,}\)</span> which means <span class="process-math">\(\col(B) = \real^{10}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.d.1"><a tabindex="-1" href="#activities-32-4-5-2" title="Copy heading and permalink for Solution 3.d.1" aria-label="Copy heading and permalink for Solution 3.d.1">🔗</a></div>
+</div></details>
+</div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 3.d"><a tabindex="-1" href="#activities-32-4-5" title="Copy heading and permalink for Task 3.d" aria-label="Copy heading and permalink for Task 3.d">🔗</a></div>
 </article>
 <article class="task exercise-like" id="activities-32-4-6"><h3 class="heading"><span class="codenumber">(e)</span></h3>
 <div class="para" id="activities-32-4-6-1-1">If <span class="process-math">\(C\)</span> is a <span class="process-math">\(14\times n\)</span> matrix and <span class="process-math">\(\col(C)=\real^{14}\text{,}\)</span> what can you conclude about <span class="process-math">\(n\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="activities-32-4-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="activities-32-4-6-2-1">If <span class="process-math">\(\col(C)=\real^{14}\text{,}\)</span> then <span class="process-math">\(C\)</span> has 14 pivot positions. Since <span class="process-math">\(C\)</span> is a <span class="process-math">\(14\times n\)</span> matrix, then <span class="process-math">\(n \geq 14\)</span> (otherwise we couldn’t have 14 pivot positions).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#activities-32-4-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.e.1"><a tabindex="-1" href="#activities-32-4-6-2" title="Copy heading and permalink for Solution 3.e.1" aria-label="Copy heading and permalink for Solution 3.e.1">🔗</a></div>
+</div></details>
 </div>
 <div class="workspace" data-space="1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 3.e"><a tabindex="-1" href="#activities-32-4-6" title="Copy heading and permalink for Task 3.e" aria-label="Copy heading and permalink for Task 3.e">🔗</a></div>
