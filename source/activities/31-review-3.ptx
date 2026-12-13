@@ -12,6 +12,21 @@
                 What is <m>A\twovec2{-3}</m>.
             </p>
         </statement>
+        <solution component="31-solutions">
+                <p>
+                    Since <m>{A\twovec10 = \threevec{-2}{1}4}</m>
+                    and <m>{A\twovec10 = \vvec_1}</m>, where 
+                    <m>\vvec_1</m> is the first column of the matrix
+                    <m>A</m>, we know that the first column of
+                    <m>A</m> is <m>\vvec_1 = \threevec{-2}{1}4</m>.
+                    Similarly, we know that the second column of 
+                    <m>A</m> is <m>\vvec_2 = \threevec11{-2}</m>.
+                </p>
+                <p>
+                    Knowing the columns of <m>A</m> we then have that
+                    <m>A\twovec2{-3} = 2\vvec_1 - 3\vvec_2 = \threevec{-4 - 3}{2 - 3}{8 + 6} = \threevec{-7}{-1}{14}.</m>
+                    </p>
+            </solution>
     </exercise>
 
     <exercise workspace="1in">
@@ -30,6 +45,27 @@
                     What is <m>B^{-1}</m>?
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    Assuming that <m>B</m> is invertible
+                    and the inverse exists, we can consider 
+                    multiplying each equation given by <m>B^{-1}</m>
+                    on the left such that
+                    <md>
+                    B^{-1}B\twovec23 = B^{-1}\twovec10,~~~B^{-1}B\twovec11 = B^{-1}\twovec01.
+                </md>
+                Since <m>B^{-1}B = I</m> these simplify to 
+                <md>
+                    \twovec23 = B^{-1}\twovec10,~~~\twovec11 = B^{-1}\twovec01.
+                </md>
+                Given this and the same justification as Problem 1 on this
+                worksheet, we would then have that the equations above give the
+                columns of <m>B^{-1}</m> such that
+                <md>
+                B^{-1} = \left[\begin{array}{rr} 2 \amp 1 \\ 3 \amp 1 \end{array}\right].
+                </md>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -38,6 +74,14 @@
                     Find a solution to the equation <m>B\xvec=\twovec4{-1}</m>.
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                   Using the inverse we have that a solution 
+                   to  <m>B\xvec=\twovec4{-1}</m> is given by 
+                   <m>\xvec=B^{-1}\twovec4{-1}</m>. Therefore,
+                <m>\xvec=\left[\begin{array}{rr} 2 \amp 1 \\ 3 \amp 1 \end{array}\right]\twovec4{-1} = 4\twovec{2}{3} - \twovec{1}{1} = \twovec{7}{11}.</m>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -46,6 +90,13 @@
                     What is the matrix <m>B</m>?
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    To find <m>B</m> we can find the inverse of 
+                    <m>B^{-1}</m>. Using Sage to do this, 
+                    we have that <m>B = \left[\begin{array}{rr} -1 \amp 1 \\ 3 \amp -2 \end{array}\right].</m>
+                </p>
+            </solution>
         </task>
     </exercise>
 
@@ -68,6 +119,16 @@
                     invertible?
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    For <m>C</m> to be invertible, we need the 
+                    determinant to not be equal to zero.  Using
+                    the method of cofactors, we can find that 
+                    the determinant is 
+                    <m>\det(C) = 3(-2 - 2) - 2(2k - 1) + 0 = -12 - 4k + 2 = -10 - 4k.</m>
+                    Therefore, <m>C</m> is invertible as long as <m>k \neq -\frac{5}{2}.</m>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -77,6 +138,19 @@
                     <m>\real^3</m>?
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    For the columns to span <m>\real^3</m>, there 
+                    must be a pivot in every row of the RREF.  This is 
+                    equivalent to there being a pivot in every column 
+                    since <m>C</m> is square.  If the RREF has a 
+                    pivot in every row and column, the matrix is invertible.
+                    Therefore, <m>C</m> being invertible is equivalent
+                    to saying that the columns span <m>\real^3</m>.
+                    This means that the columns span <m>\real^3</m> for 
+                    any value of <m>k</m> other than <m>-\frac{5}{2}</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -86,6 +160,15 @@
                     independent?
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    Similarly, the columns are linearly independent if
+                    there is a pivot in every column. This is true 
+                    for an invertible matrix.  Therefore, for the columns
+                    to be linearly independent, <m>k</m> must not equal 
+                    <m>-\frac{5}{2}</m>, but can be any other number.
+                </p>
+            </solution>
         </task>
     </exercise>
 
@@ -97,6 +180,17 @@
                     matrix <m>A</m>?
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    If <m>\vvec</m> is an eigenvector of a
+                    matrix <m>A</m>, then <m>A\vvec = \lambda\vvec</m>
+                    for the corresponding eigenvalue <m>\lambda</m>.
+                    Mainly, if <m>\vvec</m> is an eigenvector of a
+                    matrix <m>A</m>, then <m>A\vvec</m> is equal to 
+                    a scalar multiple of <m>\vvec</m> such that they 
+                    lay on the same line.
+                </p>
+            </solution>
         </task>
 
         <task workspace=".5in">
@@ -105,6 +199,16 @@
                     Why do we only discuss eigenvectors for square matrices?
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    This is because we need the output of <m>A\vvec</m>
+                    to be the same size as <m>\vvec</m>, which is only
+                    possible if <m>A</m> is square. Additionally, to 
+                    find the eigenvalues and then eigenvectors, we start
+                    with computing the determinant, which is a function
+                    that is only valid for square matrices.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -118,6 +222,15 @@
   \end{array}\right]</m>?
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    Consider the characteristic polynomial for this matrix by computing
+                    the determinant: <m>(2-\lambda)(k-\lambda) + 6 = 2k - k\lambda - 2\lambda + \lambda^2 + 6 = \lambda^2 - (2+k)\lambda + (6+2k)</m>.
+                    If we want <m>\lambda = 3</m> to be an eigenvalue, then this equation must equal
+                    zero if we plug in  <m>\lambda = 3</m>. This gives us that 
+                    <m>9 - 3(2+k) + (6+2k) = 0 \Rightarrow 9 - 6 - 3k + 6 + 2k = 0 \Rightarrow k = 9</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -127,6 +240,29 @@
                     <m>E_3</m>.
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    With <m>k = 9</m> we have the matrix <m>\left[\begin{array}{rr}
+    2 \amp 3 \\
+    -2 \amp 9
+  \end{array}\right]</m>. To find a basis for the eigenspace <m>E_3</m>, we need
+  to compute the nullspace of <md>A - 3I = \left[\begin{array}{rr}
+    2 - 3 \amp 3 \\
+    -2 \amp 9 - 3
+  \end{array}\right] = \left[\begin{array}{rr}
+    -1 \amp 3 \\
+    -2 \amp 6
+  \end{array}\right].</md> If we perform Gaussian Elimination on this 
+  matrix we have the following RREF:
+  <md>\left[\begin{array}{rr}
+    1 \amp -3 \\
+    0 \amp 0
+  \end{array}\right].</md>
+  This yields a general solution for the nullspace of 
+  <m>\xvec = x_2\twovec{3}{1}</m> such that a basis for the 
+  eigenspace <m>E_3</m> is <m>\left\{\twovec{3}{2}\right\}.</m>
+                </p>
+            </solution>
         </task>
     </exercise>
 
@@ -147,6 +283,17 @@
                     eigenvectors.
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    To find the coefficients for the linear combination
+                    of eigenvectors that make <m>\twovec{1}{0}</m>, we can
+                    set up the following augmented system and row reduce:
+                    <md>
+                    \left[\begin{array}{rr|r}2 \amp 3 \amp 1 \\ 1 \amp 1 \amp 0 \end{array}\right] \sim \left[\begin{array}{rr|r}1 \amp 0 \amp -1 \\ 0 \amp 1 \amp 1 \end{array}\right]
+                    </md>
+                    such that <m>\twovec{1}{0} = -1\vvec_1 + 1\vvec_2.</m> 
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -155,6 +302,13 @@
                     Find the vector <m>A\twovec10</m>.
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    <m>A\twovec10 = A(-\vvec_1 + \vvec_2) = -A\vvec_1 + A\vvec_2 = -\lambda_1\vvec_1 + \lambda_2\vvec_2 = -4\vvec_1 - 2\vvec_2.</m>
+                We can find the final vector by plugging in <m>\vvec_1</m> and <m>\vvec_2</m>.
+                <m>A\twovec10 = -4\vvec_1 - 2\vvec_2 = \twovec{-8 - 6}{-4 - 2} = \twovec{-14}{-6}.</m>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1.5in">
@@ -165,6 +319,15 @@
                     Then find the vector <m>A\twovec01</m>.
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    Using the same method as the previous part, we have that
+                    <m>\twovec01 = 3\vvec_1 - 2\vvec_2.</m>
+                    This means that <m>A\twovec01 = 3A\vvec_1 - 2A\vvec_2 = 3\lambda_1\vvec_1 - 2\lambda_2\vvec_2 = 12\vvec_1 + 4\vvec_2.</m>
+                    Plugging in <m>\vvec_1</m> and <m>\vvec_2</m> we have 
+                    that <m>A\twovec01 = 12\vvec_1 + 4\vvec_2 = \twovec{24 + 12}{12 + 4} = \twovec{36}{16}.</m>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -173,6 +336,13 @@
                     What is the matrix <m>A</m>?
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    The columns of the matrix <m>A</m> are given by the 
+                    results of <m>A\twovec10</m> and <m>A\twovec01</m>.
+                    This means that <m>A = \left[\begin{array}{rr} -14 \amp 36 \\ -6 \amp 16 \end{array}\right]</m>.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -183,6 +353,32 @@
                     that <m>{A=PDP^{-1}}</m>.
                 </p>
             </statement>
+            <solution component="31-solutions">
+                <p>
+                    Yes, <m>A</m> is diagonalizable because it has 
+                    two distinct eigenvalues. <m>P</m> has columns that
+                    are the eigenvectors such that 
+                    <m>P = \left[\begin{array}{rr} 2 \amp 3 \\ 1 \amp 1 \end{array}\right]</m>.
+                    <m>D</m> is a diagonal matrix of the eigenvalues such that
+                    <m>D = \left[\begin{array}{rr} 4 \amp 0 \\ 0 \amp -2 \end{array}\right]</m>.
+                    If we multiply <m>{PDP^{-1}}</m> we have that 
+                    <md>
+                    <mrow>
+                    PDP^{-1} \amp = \left[\begin{array}{rr} 2 \amp 3 \\ 1 \amp 1 \end{array}\right] \left[\begin{array}{rr} 4 \amp 0 \\ 0 \amp -2 \end{array}\right] \left(\left[\begin{array}{rr} 2 \amp 3 \\ 1 \amp 1 \end{array}\right]\right)^{-1}
+                    </mrow>
+                    <mrow>
+                    \amp = \left[\begin{array}{rr} 2 \amp 3 \\ 1 \amp 1 \end{array}\right] \left[\begin{array}{rr} 4 \amp 0 \\ 0 \amp -2 \end{array}\right] \left[\begin{array}{rr} -1 \amp 3 \\ 1 \amp -2 \end{array}\right]
+                    </mrow>
+                    <mrow>
+                    \amp = \left[\begin{array}{rr} -14 \amp 36 \\ -6 \amp 16 \end{array}\right] 
+                    </mrow>
+                    <mrow>
+                    \amp = A.
+                    </mrow>
+                    </md>
+                    Yay!
+                </p>
+            </solution>
         </task>
     </exercise>
 </worksheet>
