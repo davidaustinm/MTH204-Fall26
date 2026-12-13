@@ -24,7 +24,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     We say that <m>\bvec</m> is a linear combination of the
                     vectors <m>\vvec_1</m>, <m>\vvec_2</m>, and <m>\vvec_3</m>
@@ -45,7 +45,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     Yes, <m>\bvec</m> is a linear combination of <m>\vvec_1</m>,
                     <m>\vvec_2</m>, and <m>\vvec_3</m>.
@@ -96,7 +96,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     As seen in the previous task, there are infinitely many ways
                     to write <m>\bvec</m> as a linear combination of the three
@@ -125,7 +125,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <sage>
                     <input>
                            A = matrix(3,3,[2,1,5,
@@ -156,7 +156,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                <p>
                 The vector <m>\vvec_3</m> is a linear combination of <m>\vvec_1</m> and <m>\vvec_2</m>, so the 
                 span of these three vectors is the same as the span of <m>\vvec_1</m> and <m>\vvec_2</m>. 
@@ -174,7 +174,7 @@
                     in vector parametric form.
                 </p>
             </statement>
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     As in part (b), parametric form
                     <md>
@@ -196,7 +196,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     A basis for <m>\col(A)</m> is
                     <md>
@@ -222,7 +222,7 @@
                     <m>p</m> is <m>\col(A)</m> a subspace of <m>\real^p</m>?
                 </p>
             </statement>
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     The dimension of <m>\col(A)</m> is 2, since the basis has two vectors. 
                     The subspace <m>\col(A)</m> is a subspace of <m>\real^3</m> since the column vectors 
@@ -239,7 +239,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
               <p>  The matrix <m> A </m> is not invertible since <m>A</m> does not 
                 row reduce to the identity matrix. (Lots of connections here - The columns of <m>A</m> are not linearly independent, 
                 as there is not a pivot in every column of <m>A</m>. The columns of <m>A</m> do not span <m>\real^3</m> 
@@ -257,7 +257,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     If a vector <m>\bvec</m> is in <m>\col(A)</m>, then the equation <m>A\xvec = \bvec</m> 
                     has at least one solution. 
@@ -285,7 +285,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     If <m>\rank(A) = 3</m>, then <m>A</m> has 3 pivot positions. 
                     Since <m>A</m> is a <m>3\times4</m> matrix, 
@@ -303,7 +303,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     If <m>\rank(A) = 1</m>, then <m>A</m> has 1 pivot position. 
                     Since <m>A</m> is a <m>3\times4</m> matrix, 
@@ -321,7 +321,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     A simple example of a <m>3\times4</m> matrix <m>A</m> whose rank is <m>1</m> is
                     <m>A = \begin{bmatrix} 1 \amp 0 \amp; 0 \amp; 0 \\ 0 \amp; 0 \amp; 0 \amp; 0 \\ 0 \amp; 0 \amp; 0 \amp; 0 \end{bmatrix}</m>.
@@ -344,7 +344,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     The largest possible value for <m>\rank(A)</m> is 10, since the rank of a matrix 
                     (number of pivot positions) cannot 
@@ -361,7 +361,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     If <m>\rank(A)</m> is this largest possible value, then <m>A</m> has 10 pivot positions. 
                     Since <m>A</m> is a <m>10\times15</m> matrix, 
@@ -379,7 +379,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     The largest possible value of <m>\rank(B)</m> is 10, since the rank of a matrix 
                     (number of pivot positions) cannot 
@@ -396,7 +396,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     If <m>\rank(B)</m> is this largest possible value, then <m>B</m> has 10 pivot positions. 
                     Since <m>B</m> is a <m>12\times10</m> matrix, 
@@ -415,7 +415,7 @@
                 </p>
             </statement>
 
-            <solution>
+            <solution component="29-solutions">
                 <p>
                     If <m>\col(C)=\real^{14}</m>, then <m>C</m> has 14 pivot positions. 
                     Since <m>C</m> is a <m>14\times n</m> matrix, 
