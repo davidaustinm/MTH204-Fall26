@@ -170,6 +170,7 @@
 
             <!-- Include handouts -->
             <xi:include href="./final/finalF26.ptx"/>
+            <xi:include href="./final/MHR_final_retakes.ptx"/>
         </chapter>
 
     </book>
