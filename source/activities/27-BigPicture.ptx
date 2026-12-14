@@ -48,8 +48,24 @@
             </statement>
             <solution component="27-solutions">
                 <p>
-                    
+                   The characteristic polynomial is <m>(-2 - \lambda)(-2 - \lambda) - (2)(8) = 4 + 4\lambda + \lambda^2 - 16 = \lambda^2 + 4\lambda - 12.</m>
+                   Setting this equal to zero and factoring we have <m>(\lambda + 6)(\lambda - 2) = 0</m>,
+                   which gives the eigenvalues of <m>\lambda = -6, 2.</m>
                 </p>
+                <p>
+                    For <m>\lambda = -6</m> to find the basis of the
+                    eigenspace <m>E_{-6}</m> we consider the matrix <m>A + 6I = \left[\begin{array}{rr} 4 \amp 8 \\ 2 \amp 4 \right].</m>
+                    Row reducing and putting in parametric form we have that <m>x_1 = -2x_2</m> such that 
+                    a general solution vector for the nullspace is given by <m>\xvec = x_2\twovec{-2}{1}</m>
+                    giving a basis vector of <m>\twovec{-2}{1}</m>.
+                    </p>
+                    <p>
+                    For <m>\lambda = 2</m> to find the basis of the
+                    eigenspace <m>E_{2}</m> we consider the matrix <m>A - 2I = \left[\begin{array}{rr} -4 \amp 8 \\ 2 \amp -4 \right].</m>
+                    Row reducing and putting in parametric form we have that <m>x_1 = 2x_2</m> such that 
+                    a general solution vector for the nullspace is given by <m>\xvec = x_2\twovec{2}{1}</m>
+                    giving a basis vector of <m>\twovec{2}{1}</m>.
+                    </p>
             </solution>
         </task>
 
@@ -63,7 +79,9 @@
             </statement>
             <solution component="27-solutions">
                 <p>
-                    
+                    Yes, <m>A</m> is diagonalizable since there are
+                    two distinct eigenvalues. Here, 
+                    <m>P = \left[\begin{array}{rr} -2 \amp 2 \\ 1 \amp 1 \right]</m> and <m>D = \left[\begin{array}{rr} -6 \amp 0 \\ 0 \amp 2 \right]</m>
                 </p>
             </solution>
         </task>
@@ -76,7 +94,8 @@
             </statement>
             <solution component="27-solutions">
                 <p>
-                    
+                    <m>A^3 = PD^3P^{-1} = P\left[\begin{array}{rr} (-6)^3 \amp 0 \\ 0 \amp (2)^3 \right]P^{-1}</m>
+                with <m>P</m> and <m>P^{-1}</m> the same as 1(b).
                 </p>
             </solution>
         </task>
@@ -89,7 +108,8 @@
             </statement>
             <solution component="27-solutions">
                 <p>
-                    
+                    <m>A^{-1} = PD^{-1}P^{-1} = P\left[\begin{array}{rr} -\frac{1}{6} \amp 0 \\ 0 \amp \frac{1}{2} \right]P^{-1}</m>
+                with <m>P</m> and <m>P^{-1}</m> the same as 1(b).
                 </p>
             </solution>
         </task>
@@ -103,7 +123,18 @@
             </statement>
             <solution component="27-solutions">
                 <p>
-                    
+                   Because <m>A</m> is diagonalizable, we have that 
+                   <m>A = PDP^{-1}</m>. Using the properties of 
+                   determinants, we then have that
+                   <m>\det(A) = \det(PDP^{-1}) = \det(P)\det(D)\det(P^{-1}) = \det(PP^{-1})\det(D) = \det(I)\det(D) = \det(D)</m>.
+                   This comes from using the fact that the determinant outputs a number
+                   such that the order of the multiplication doesn't matter.
+                   Additionally, we know that the determinant of the identity matrix is 1.
+                   Therefore, <m>\det(A) = \det(D)</m> and since <m>D</m> is a diagonal matrix,
+                   it's determinant is the product of the diagonal elements.  These
+                   diagonal elements are exactly the eigenvalues and therefore,
+                   <m>\det(A)</m> is the product of the eigenvalues.
+                   In this case, that means that <m>\det(A) = (-6)(2) = -12</m>.
                 </p>
             </solution>
         </task>
