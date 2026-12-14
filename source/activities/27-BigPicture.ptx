@@ -46,6 +46,11 @@
                     eigenspaces.
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="2in">
@@ -56,6 +61,11 @@
                     <m>A = PDP^{-1}</m>.
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -64,6 +74,11 @@
                     Find a diagonalization of <m>A^3</m>.
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -72,6 +87,11 @@
                     Find a diagonalization of <m>A^{-1}</m>.
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -81,6 +101,11 @@
                     the product of the eigenvalues of <m>A</m>.
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    
+                </p>
+            </solution>
         </task>
     </exercise>
 
@@ -99,6 +124,12 @@
                     about <m>\det(A)</m>?
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    The <m>\det(A)</m> is equal to the product of the eigenvalues
+                    and thus <m>\det(A) = 0.</m>
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -107,6 +138,12 @@
                     What does this say about the invertibility of <m>A</m>?
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    If <m>\det(A) = 0</m>, then the matrix <m>A</m> is 
+                    not invertible.
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -116,6 +153,14 @@
                     invertibility?
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                   If the eigenvalues are all non-zero, then the 
+                   matrix is invertible because the determinant is nonzero.
+                   If at least one eigenvalue is 0, then the matrix
+                   is not invertible. 
+                </p>
+            </solution>
         </task>
     </exercise>
 
@@ -168,6 +213,11 @@
                     eigenspaces.
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -176,6 +226,11 @@
                     Find a diagonalization of <m>B</m>.
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -184,6 +239,11 @@
                     What happens when you look at <m>B^k</m> as <m>k</m> grows?
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    
+                </p>
+            </solution>
         </task>
 
         <task workspace="1in">
@@ -193,6 +253,11 @@
                     <m>B</m> that distinguishes the long-term behavior?
                 </p>
             </statement>
+            <solution component="27-solutions">
+                <p>
+                    
+                </p>
+            </solution>
         </task>
     </exercise>
 
